@@ -4,15 +4,15 @@ Visualize your compliance risks
 
 ## 项目目录结构
 
-extension/ # 浏览器插件（用于前端交互）
-engine/ # 合规风险检测引擎（端侧推理/模型量化）
-rules/ # 多法域风险合规检测配置
-datasets/ # 实验数据集（训练/测试样本，Git LFS管理）
-experiments/ # 实验代码与结果（按日期/实验ID归档）
-docs/ # 项目文档（设计文档，会议记录，周报，ADR）
-scripts/ # 训练/数据处理/部署脚本
-shared/ # 共享类型定义、通信协议、公共工具
-tests/ # 单元测试/集成测试
+- extension/ # 浏览器插件（用于前端交互）
+- engine/ # 合规风险检测引擎（端侧推理/模型量化）
+- rules/ # 多法域风险合规检测配置
+- datasets/ # 实验数据集（训练/测试样本，Git LFS管理）
+- experiments/ # 实验代码与结果（按日期/实验ID归档）
+- docs/ # 项目文档（设计文档，会议记录，周报，ADR）
+- scripts/ # 训练/数据处理/部署脚本
+- shared/ # 共享类型定义、通信协议、公共工具
+- tests/ # 单元测试/集成测试
 
 ## Git 工作模式
 
@@ -41,7 +41,7 @@ tests/ # 单元测试/集成测试
   - `refactor`：代码重构（不影响功能）
   - `test`：添加测试
   - `chore`：其他变更（构建过程或辅助工具）
-使用Git LFS管理大文件（.bin,.pt,.onnx等）
-- 安装Git LFS：`git lfs install`
-- 跟踪大文件：`git lfs track "*.bin"`
-- 提交大文件：`git add .gitattributes`
+- 使用Git LFS管理大文件（.bin,.pt,.onnx等）
+  - 安装Git LFS：`git lfs install`
+  - 跟踪大文件：`git lfs track "*.bin"`
+  - 提交大文件：`git add .gitattributes`
