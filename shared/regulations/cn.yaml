@@ -1,0 +1,66 @@
+jurisdiction: China-PIPL
+version: "1.0"
+description: |
+  risk_level 定义：
+    - 1: 一般个人信息，泄露可能导致不便或轻微影响
+    - 2: 敏感个人信息，泄露易导致人格尊严受损或人身财产安全受侵害（依据《个人信息保护法》第28条）
+
+sensitive_topics:
+  - id: biometric
+    category: special_category_data
+    article: "《个人信息保护法》第28条"
+    action: require_consent
+    risk_level: 2
+  - id: religious_belief
+    category: special_category_data
+    article: "《个人信息保护法》第28条"
+    action: require_consent
+    risk_level: 2
+  - id: medical_health
+    category: special_category_data
+    article: "《个人信息保护法》第28条"
+    action: require_consent
+    risk_level: 2
+  - id: financial_account
+    category: special_category_data
+    article: "《个人信息保护法》第28条"
+    action: require_consent
+    risk_level: 2
+  - id: precise_geolocation
+    category: special_category_data
+    article: "《个人信息保护法》第28条"
+    action: require_consent
+    risk_level: 2
+  - id: minor_under_14
+    category: special_category_data
+    article: "《个人信息保护法》第28条"
+    action: require_consent
+    risk_level: 2
+  - id: national_id_number
+    category: special_category_data
+    article: "《个人信息保护法》第28条（司法解释明确为敏感信息）"
+    action: require_consent
+    risk_level: 2
+
+explicit_pii:
+  - id: name
+    action: notify_user
+    risk_level: 1
+  - id: phone
+    action: notify_user
+    risk_level: 1
+  - id: email
+    action: notify_user
+    risk_level: 1
+  - id: address
+    action: notify_user
+    risk_level: 1
+  - id: ip_address
+    action: notify_user
+    risk_level: 1
+  - id: cookie_id
+    action: notify_user
+    risk_level: 1
+  - id: browsing_history
+    action: notify_user
+    risk_level: 1

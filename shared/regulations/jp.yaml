@@ -1,0 +1,63 @@
+jurisdiction: Japan-APPI
+version: "1.0"
+description: |
+  risk_level 定义：
+    - 1: 一般个人信息（APPI第2条第1项），处理需符合一般规则
+    - 2: 要配慮個人情報（APPI第2条第3项），需特别配慮，防止不公平歧视
+
+sensitive_topics:
+  - id: race_ethnicity
+    category: requiring_special_care
+    article: "APPI Art.2(3)"
+    action: require_explicit_consent
+    risk_level: 2
+  - id: creed_belief
+    category: requiring_special_care
+    article: "APPI Art.2(3)"
+    action: require_explicit_consent
+    risk_level: 2
+  - id: criminal_record
+    category: requiring_special_care
+    article: "APPI Art.2(3)"
+    action: require_explicit_consent
+    risk_level: 2
+  - id: medical_history
+    category: requiring_special_care
+    article: "APPI Art.2(3)"
+    action: require_explicit_consent
+    risk_level: 2
+  - id: disability
+    category: requiring_special_care
+    article: "APPI Art.2(3)"
+    action: require_explicit_consent
+    risk_level: 2
+  - id: genetic_data
+    category: requiring_special_care
+    article: "APPI Art.2(3)"
+    action: require_explicit_consent
+    risk_level: 2
+  - id: biometric_data
+    category: requiring_special_care
+    article: "APPI Art.2(3)"
+    action: require_explicit_consent
+    risk_level: 2
+
+explicit_pii:
+  - id: name
+    action: notify_user
+    risk_level: 1
+  - id: birth_date
+    action: notify_user
+    risk_level: 1
+  - id: address
+    action: notify_user
+    risk_level: 1
+  - id: phone
+    action: notify_user
+    risk_level: 1
+  - id: email
+    action: notify_user
+    risk_level: 1
+  - id: ip_address
+    action: notify_user
+    risk_level: 1

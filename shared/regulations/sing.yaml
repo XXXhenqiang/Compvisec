@@ -1,0 +1,63 @@
+jurisdiction: Singapore-PDPA
+version: "1.0"
+description: |
+  risk_level 定义：
+    - 1: 一般个人信息，需合理保护（PDPA Ch.6.2）
+    - 2: 高风险数据（PDPA Ch.6.8），泄露可能造成重大损害，需强化保护
+
+sensitive_topics:
+  - id: nric_number
+    category: high_risk_data
+    article: "PDPA Section 19 + PDPC NRIC Guidelines"
+    action: prohibit_general_use
+    risk_level: 2
+  - id: financial_account_info
+    category: high_risk_data
+    article: "PDPA Ch.6.8"
+    action: enhance_protection
+    risk_level: 2
+  - id: medical_records
+    category: high_risk_data
+    article: "PDPA Ch.6.8"
+    action: enhance_protection
+    risk_level: 2
+  - id: biometric_data
+    category: high_risk_data
+    article: "PDPA Ch.6.8"
+    action: enhance_protection
+    risk_level: 2
+  - id: genetic_data
+    category: high_risk_data
+    article: "PDPA Ch.6.8"
+    action: enhance_protection
+    risk_level: 2
+  - id: private_keys_passwords
+    category: high_risk_data
+    article: "PDPA Ch.6.8"
+    action: enhance_protection
+    risk_level: 2
+  - id: precise_geolocation
+    category: high_risk_data
+    article: "PDPA Ch.6.8"
+    action: enhance_protection
+    risk_level: 2
+
+explicit_pii:
+  - id: name
+    action: notify_user
+    risk_level: 1
+  - id: phone
+    action: notify_user
+    risk_level: 1
+  - id: email
+    action: notify_user
+    risk_level: 1
+  - id: address
+    action: notify_user
+    risk_level: 1
+  - id: ip_address
+    action: notify_user
+    risk_level: 1
+  - id: browsing_history
+    action: notify_user
+    risk_level: 1

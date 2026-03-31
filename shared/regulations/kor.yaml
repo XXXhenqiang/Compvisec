@@ -1,0 +1,75 @@
+jurisdiction: Korea-PIPA
+version: "1.0"
+description: |
+  risk_level 定义：
+    - 1: 一般个人信息（PIPA第2条）
+    - 2: 敏感信息（PIPA第23条），需单独同意，原则禁止处理
+
+sensitive_topics:
+  - id: ideology_belief
+    category: sensitive_information
+    article: "PIPA Art.23"
+    action: require_separate_consent
+    risk_level: 2
+  - id: political_orientation
+    category: sensitive_information
+    article: "PIPA Art.23"
+    action: require_separate_consent
+    risk_level: 2
+  - id: religious_belief
+    category: sensitive_information
+    article: "PIPA Art.23"
+    action: require_separate_consent
+    risk_level: 2
+  - id: trade_union_membership
+    category: sensitive_information
+    article: "PIPA Art.23"
+    action: require_separate_consent
+    risk_level: 2
+  - id: health_data
+    category: sensitive_information
+    article: "PIPA Art.23"
+    action: require_separate_consent
+    risk_level: 2
+  - id: sex_life_orientation
+    category: sensitive_information
+    article: "PIPA Art.23"
+    action: require_separate_consent
+    risk_level: 2
+  - id: genetic_data
+    category: sensitive_information
+    article: "PIPA Art.23"
+    action: require_separate_consent
+    risk_level: 2
+  - id: biometric_data
+    category: sensitive_information
+    article: "PIPA Art.23"
+    action: require_separate_consent
+    risk_level: 2
+  - id: criminal_record
+    category: sensitive_information
+    article: "PIPA Art.23"
+    action: require_separate_consent
+    risk_level: 2
+
+explicit_pii:
+  - id: name
+    action: notify_user
+    risk_level: 1
+  - id: resident_registration_number
+    category: special_protection
+    article: "PIPA Art.24-2"
+    action: require_separate_consent
+    risk_level: 2
+  - id: phone
+    action: notify_user
+    risk_level: 1
+  - id: email
+    action: notify_user
+    risk_level: 1
+  - id: address
+    action: notify_user
+    risk_level: 1
+  - id: ip_address
+    action: notify_user
+    risk_level: 1

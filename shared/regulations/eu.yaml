@@ -1,0 +1,71 @@
+jurisdiction: EU-GDPR
+version: "1.0"
+description: |
+  risk_level 定义：
+    - 1: 一般个人信息，处理需符合Art.6合法基础
+    - 2: 特殊类别数据（Art.9），原则禁止处理，仅限Art.9(2)例外情形
+
+sensitive_topics:
+  - id: racial_ethnic_origin
+    category: special_category_data
+    article: "GDPR Art.9"
+    action: require_consent_or_exception
+    risk_level: 2
+  - id: political_opinion
+    category: special_category_data
+    article: "GDPR Art.9"
+    action: require_consent_or_exception
+    risk_level: 2
+  - id: religious_philosophical_belief
+    category: special_category_data
+    article: "GDPR Art.9"
+    action: require_consent_or_exception
+    risk_level: 2
+  - id: trade_union_membership
+    category: special_category_data
+    article: "GDPR Art.9"
+    action: require_consent_or_exception
+    risk_level: 2
+  - id: genetic_data
+    category: special_category_data
+    article: "GDPR Art.9"
+    action: require_consent_or_exception
+    risk_level: 2
+  - id: biometric_data
+    category: special_category_data
+    article: "GDPR Art.9"
+    action: require_consent_or_exception
+    risk_level: 2
+  - id: health_data
+    category: special_category_data
+    article: "GDPR Art.9"
+    action: require_consent_or_exception
+    risk_level: 2
+  - id: sex_life_orientation
+    category: special_category_data
+    article: "GDPR Art.9"
+    action: require_consent_or_exception
+    risk_level: 2
+
+explicit_pii:
+  - id: name
+    action: notify_user
+    risk_level: 1
+  - id: email
+    action: notify_user
+    risk_level: 1
+  - id: phone
+    action: notify_user
+    risk_level: 1
+  - id: address
+    action: notify_user
+    risk_level: 1
+  - id: ip_address
+    action: notify_user
+    risk_level: 1
+  - id: cookie_id
+    action: notify_user
+    risk_level: 1
+  - id: transaction_history
+    action: notify_user
+    risk_level: 1

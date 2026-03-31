@@ -1,0 +1,73 @@
+jurisdiction: US-CCPA
+version: "1.0"
+description: |
+  risk_level 定义：
+    - 1: 一般个人信息，需在收集时告知（CCPA §1798.100(a)(1)）
+    - 2: 敏感个人信息（CCPA §1798.140(ae)），需提供限制使用权利
+
+sensitive_topics:
+  - id: ssn_drivers_license
+    category: sensitive_personal_info
+    article: "CCPA §1798.140(ae)(1)(A)"
+    action: provide_opt_out
+    risk_level: 2
+  - id: account_credentials
+    category: sensitive_personal_info
+    article: "CCPA §1798.140(ae)(1)(B)"
+    action: provide_opt_out
+    risk_level: 2
+  - id: precise_geolocation
+    category: sensitive_personal_info
+    article: "CCPA §1798.140(ae)(1)(C)"
+    action: provide_opt_out
+    risk_level: 2
+  - id: racial_ethnic_origin
+    category: sensitive_personal_info
+    article: "CCPA §1798.140(ae)(1)(D)"
+    action: provide_opt_out
+    risk_level: 2
+  - id: religious_philosophical_belief
+    category: sensitive_personal_info
+    article: "CCPA §1798.140(ae)(1)(D)"
+    action: provide_opt_out
+    risk_level: 2
+  - id: genetic_data
+    category: sensitive_personal_info
+    article: "CCPA §1798.140(ae)(1)(F)"
+    action: provide_opt_out
+    risk_level: 2
+  - id: biometric_data
+    category: sensitive_personal_info
+    article: "CCPA §1798.140(ae)(2)"
+    action: provide_opt_out
+    risk_level: 2
+  - id: health_data
+    category: sensitive_personal_info
+    article: "CCPA §1798.140(ae)(3)"
+    action: provide_opt_out
+    risk_level: 2
+  - id: sex_life_orientation
+    category: sensitive_personal_info
+    article: "CCPA §1798.140(ae)(4)"
+    action: provide_opt_out
+    risk_level: 2
+
+explicit_pii:
+  - id: name
+    action: notify_user
+    risk_level: 1
+  - id: email
+    action: notify_user
+    risk_level: 1
+  - id: phone
+    action: notify_user
+    risk_level: 1
+  - id: postal_address
+    action: notify_user
+    risk_level: 1
+  - id: ip_address
+    action: notify_user
+    risk_level: 1
+  - id: browsing_history
+    action: notify_user
+    risk_level: 1
