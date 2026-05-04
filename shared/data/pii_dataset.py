@@ -470,8 +470,10 @@ def generate_clean_samples(n: int = 50) -> List[Dict]:
 # 主函数
 # ========================
 
-def build_dataset(output_path: str = "data/pii_test.jsonl"):
-    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+def build_dataset(output_path: str = "pii_test.jsonl"):
+    output_dir = os.path.dirname(output_path)
+    if output_dir:
+        os.makedirs(output_dir, exist_ok=True)
 
     print("[Data] Generating synthetic PII dataset...")
 

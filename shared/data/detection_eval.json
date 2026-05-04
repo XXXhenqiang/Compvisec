@@ -1,0 +1,22 @@
+{
+  "synthetic": [
+    {
+      "system": "Rule-Only",
+      "precision": 0.9292,
+      "recall": 0.6589,
+      "f1": 0.771,
+      "fnr": 0.3411,
+      "tp": 564,
+      "fp": 43,
+      "fn": 292,
+      "avg_latency_ms": 0.02
+    }
+  ],
+  "enron": [
+    {
+      "system": "Rule-Only",
+      "total_detections": 63,
+      "entities_per_email": 0.238
+    }
+  ]
+}

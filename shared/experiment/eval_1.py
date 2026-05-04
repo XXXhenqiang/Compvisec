@@ -15,7 +15,7 @@ from collections import defaultdict, Counter
 from dataclasses import dataclass
 
 # 确保能导入 engine 模块
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath((__file__))))))
 
 
 # ========================
@@ -223,11 +223,10 @@ class DetectorWrapper:
 
 def run_detection_experiment():
     # 加载数据
-    synth_data = load_dataset("data/pii_test.jsonl")
-    print(f"[Eval] Loaded {len(synth_data)} synthetic samples")
-
-    enron_data = load_dataset("data/enron_subset.jsonl")
-    print(f"[Eval] Loaded {len(enron_data)} Enron samples")
+    # 自动定位到 shared/ 目录下的 data/ 文件夹
+    _DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+    synth_data = load_dataset(os.path.join(_DATA_DIR, "pii_test.jsonl"))
+    enron_data = load_dataset(os.path.join(_DATA_DIR, "enron_subset.jsonl"))
 
     # 初始化检测器
     print("\n[Eval] Initializing detectors...")

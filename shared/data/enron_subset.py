@@ -28,13 +28,16 @@ def clean_email_text(raw: str) -> str:
 
 
 def prepare_enron_subset(
-    output_path: str = "data/enron_subset.jsonl",
+    output_path: str = "enron_subset.jsonl",
     sample_size: int = 1000,
 ):
-    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    output_dir = os.path.dirname(output_path)
+    if output_dir:
+        os.makedirs(output_dir, exist_ok=True)
 
-    print("[Data] Loading Enron Email Dataset from HuggingFace...")
-    dataset = load_dataset("dair-ai/enron_emails", split="train")
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+    maildir_path = os.path.join(os.path.dirname(current_dir), "data", "maildir")
+    dataset = load_dataset("text", data_dir=maildir_path, split="train")
 
     print(f"[Data] Full dataset size: {len(dataset)}")
     print(f"[Data] Columns: {dataset.column_names}")

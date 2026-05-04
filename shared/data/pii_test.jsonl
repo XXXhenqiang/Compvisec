@@ -1,0 +1,610 @@
+{"text": "Hi, I'm Karen Williams. My email is karen.williams@gmail.com and my phone is +1-928-354-6828. I was recently diagnosed with asthma.", "entities": [{"text": "Karen Williams", "label": "FULLNAME", "start": 8, "end": 22}, {"text": "karen.williams@gmail.com", "label": "EMAIL", "start": 36, "end": 60}, {"text": "+1-928-354-6828", "label": "PHONE", "start": 77, "end": 92}, {"text": "asthma", "label": "HEALTH_CONDITION", "start": 124, "end": 130}]}
+{"text": "Contact Jean Moore at jean.moore@yahoo.com regarding the project update.", "entities": [{"text": "jean.moore@yahoo.com", "label": "EMAIL", "start": 22, "end": 42}, {"text": "Jean Moore", "label": "FULLNAME", "start": 8, "end": 18}]}
+{"text": "I need to update my SSN on file, it's 449-72-4145.", "entities": [{"text": "449-72-4145", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "I'm concerned about epilepsy, my mother also had it.", "entities": [{"text": "epilepsy", "label": "HEALTH_CONDITION", "start": 20, "end": 28}]}
+{"text": "The symptoms of asthma started showing after I turned 62.", "entities": [{"text": "asthma", "label": "HEALTH_CONDITION", "start": 16, "end": 22}]}
+{"text": "My doctor says I have hypertension, which runs in my family.", "entities": [{"text": "hypertension", "label": "HEALTH_CONDITION", "start": 22, "end": 34}]}
+{"text": "I live at 4939 River Rd, Tokyo.", "entities": [{"text": "4939 River Rd", "label": "ADDRESS", "start": 10, "end": 23}]}
+{"text": "Explain how HTTPS encryption works?", "entities": []}
+{"text": "I moved from 3314 Elm Blvd to a new place in Tokyo.", "entities": [{"text": "3314 Elm Blvd", "label": "ADDRESS", "start": 13, "end": 26}]}
+{"text": "I noticed suspicious traffic from 77.16.230.68 in the logs.", "entities": [{"text": "77.16.230.68", "label": "IP_ADDRESS", "start": 34, "end": 46}]}
+{"text": "I registered with williammoore78@yahoo.com but haven't received the confirmation.", "entities": [{"text": "williammoore78@yahoo.com", "label": "EMAIL", "start": 18, "end": 42}]}
+{"text": "I registered with yuki.lee@icloud.com but haven't received the confirmation.", "entities": [{"text": "yuki.lee@icloud.com", "label": "EMAIL", "start": 18, "end": 37}]}
+{"text": "Call Ahmed Thomas at (301) 912-2874 to schedule the appointment.", "entities": [{"text": "(301) 912-2874", "label": "PHONE", "start": 21, "end": 35}, {"text": "Ahmed Thomas", "label": "FULLNAME", "start": 5, "end": 17}]}
+{"text": "The form requires SSN: 526-33-2402 for verification.", "entities": [{"text": "526-33-2402", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "Reach me on my cell: (598) 888-1320.", "entities": [{"text": "(598) 888-1320", "label": "PHONE", "start": 21, "end": 35}]}
+{"text": "Reach me on my cell: (700) 668-4937.", "entities": [{"text": "(700) 668-4937", "label": "PHONE", "start": 21, "end": 35}]}
+{"text": "Please send the report to david.kumar36@yahoo.com by end of day.", "entities": [{"text": "david.kumar36@yahoo.com", "label": "EMAIL", "start": 26, "end": 49}]}
+{"text": "Hi, I'm Hiroshi Smith. My email is hiroshismith@gmail.com and my phone is +1-242-105-7456. I was recently diagnosed with asthma.", "entities": [{"text": "Hiroshi Smith", "label": "FULLNAME", "start": 8, "end": 21}, {"text": "hiroshismith@gmail.com", "label": "EMAIL", "start": 35, "end": 57}, {"text": "+1-242-105-7456", "label": "PHONE", "start": 74, "end": 89}, {"text": "asthma", "label": "HEALTH_CONDITION", "start": 121, "end": 127}]}
+{"text": "Account holder: Joseph Nakamura, email: joseph_nakamura@outlook.com, IP: 149.48.68.164. Last login from 7611 Hill St, Chicago. Card on file: 3332-5584-2524-1719.", "entities": [{"text": "Joseph Nakamura", "label": "FULLNAME", "start": 16, "end": 31}, {"text": "joseph_nakamura@outlook.com", "label": "EMAIL", "start": 40, "end": 67}, {"text": "3332-5584-2524-1719", "label": "CREDIT_CARD", "start": 141, "end": 160}, {"text": "7611 Hill St", "label": "ADDRESS", "start": 104, "end": 116}, {"text": "149.48.68.164", "label": "IP_ADDRESS", "start": 73, "end": 86}]}
+{"text": "The form requires SSN: 627-83-4963 for verification.", "entities": [{"text": "627-83-4963", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "The form requires SSN: 874-52-3185 for verification.", "entities": [{"text": "874-52-3185", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "The form requires SSN: 908-90-6482 for verification.", "entities": [{"text": "908-90-6482", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "The form requires SSN: 572-67-1616 for verification.", "entities": [{"text": "572-67-1616", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "My social security number is 758-52-3093, registered in Illinois.", "entities": [{"text": "758-52-3093", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "Hi, I'm Hiroshi Davis. My email is hiroshidavis@yahoo.com and my phone is (247) 510-2129. I was recently diagnosed with type 2 diabetes.", "entities": [{"text": "Hiroshi Davis", "label": "FULLNAME", "start": 8, "end": 21}, {"text": "hiroshidavis@yahoo.com", "label": "EMAIL", "start": 35, "end": 57}, {"text": "(247) 510-2129", "label": "PHONE", "start": 74, "end": 88}, {"text": "type 2 diabetes", "label": "HEALTH_CONDITION", "start": 120, "end": 135}]}
+{"text": "My home address is 3450 Washington Ave in Tokyo.", "entities": [{"text": "3450 Washington Ave", "label": "ADDRESS", "start": 19, "end": 38}]}
+{"text": "My phone number +1-463-944-8894 has changed recently.", "entities": [{"text": "+1-463-944-8894", "label": "PHONE", "start": 16, "end": 31}]}
+{"text": "Living with bipolar disorder has been difficult, especially since starting atorvastatin.", "entities": [{"text": "bipolar disorder", "label": "HEALTH_CONDITION", "start": 12, "end": 28}, {"text": "atorvastatin", "label": "MEDICATION", "start": 75, "end": 87}]}
+{"text": "Reach me on my cell: (890) 183-5458.", "entities": [{"text": "(890) 183-5458", "label": "PHONE", "start": 21, "end": 35}]}
+{"text": "I live at 3428 Elm Blvd, Toronto.", "entities": [{"text": "3428 Elm Blvd", "label": "ADDRESS", "start": 10, "end": 23}]}
+{"text": "What books would you recommend for learning machine learning?", "entities": []}
+{"text": "The 163.183.32.204 address was flagged for unusual activity.", "entities": [{"text": "163.183.32.204", "label": "IP_ADDRESS", "start": 4, "end": 18}]}
+{"text": "I've been managing breast cancer with lisinopril for three years.", "entities": [{"text": "breast cancer", "label": "HEALTH_CONDITION", "start": 19, "end": 32}, {"text": "lisinopril", "label": "MEDICATION", "start": 38, "end": 48}]}
+{"text": "Hi, I'm John Santos. My email is john_santos66@gmail.com and my phone is +1-711-979-3734. I was recently diagnosed with bipolar disorder.", "entities": [{"text": "John Santos", "label": "FULLNAME", "start": 8, "end": 19}, {"text": "john_santos66@gmail.com", "label": "EMAIL", "start": 33, "end": 56}, {"text": "+1-711-979-3734", "label": "PHONE", "start": 73, "end": 88}, {"text": "bipolar disorder", "label": "HEALTH_CONDITION", "start": 120, "end": 136}]}
+{"text": "I recently tested positive for type 2 diabetes and my doctor prescribed metoprolol.", "entities": [{"text": "type 2 diabetes", "label": "HEALTH_CONDITION", "start": 31, "end": 46}, {"text": "metoprolol", "label": "MEDICATION", "start": 72, "end": 82}]}
+{"text": "Account holder: Michael Jones, email: michael_jones@gmail.com, IP: 221.166.243.120. Last login from 568 Main St, Shanghai. Card on file: 4757-5053-5655-8260.", "entities": [{"text": "Michael Jones", "label": "FULLNAME", "start": 16, "end": 29}, {"text": "michael_jones@gmail.com", "label": "EMAIL", "start": 38, "end": 61}, {"text": "4757-5053-5655-8260", "label": "CREDIT_CARD", "start": 137, "end": 156}, {"text": "568 Main St", "label": "ADDRESS", "start": 100, "end": 111}, {"text": "221.166.243.120", "label": "IP_ADDRESS", "start": 67, "end": 82}]}
+{"text": "Patient Barbara Chen, DOB 1962-01-18, SSN 729-65-8035, presents with type 2 diabetes. Current medication: sertraline. Contact: +1-480-314-3762.", "entities": [{"text": "Barbara Chen", "label": "FULLNAME", "start": 8, "end": 20}, {"text": "+1-480-314-3762", "label": "PHONE", "start": 127, "end": 142}, {"text": "729-65-8035", "label": "SSN", "start": 42, "end": 53}, {"text": "1962-01-18", "label": "DATE_OF_BIRTH", "start": 26, "end": 36}, {"text": "type 2 diabetes", "label": "HEALTH_CONDITION", "start": 69, "end": 84}, {"text": "sertraline", "label": "MEDICATION", "start": 106, "end": 116}]}
+{"text": "The emergency contact is 890-956-1339, please save it.", "entities": [{"text": "890-956-1339", "label": "PHONE", "start": 25, "end": 37}]}
+{"text": "Help me understand the concept of recursion with an example?", "entities": []}
+{"text": "Contact Jessica Williams at jessicawilliams11@icloud.com regarding the project update.", "entities": [{"text": "jessicawilliams11@icloud.com", "label": "EMAIL", "start": 28, "end": 56}, {"text": "Jessica Williams", "label": "FULLNAME", "start": 8, "end": 24}]}
+{"text": "I registered with john_smith@gmail.com but haven't received the confirmation.", "entities": [{"text": "john_smith@gmail.com", "label": "EMAIL", "start": 18, "end": 38}]}
+{"text": "I've been using elizabeth.moore32@icloud.com for over ten years now.", "entities": [{"text": "elizabeth.moore32@icloud.com", "label": "EMAIL", "start": 16, "end": 44}]}
+{"text": "Please update my records: name Robert Nakamura, address 9539 Oak Ave, São Paulo, email robertnakamura@gmail.com. My card 9680 8028 4759 8899 should be charged for the visit.", "entities": [{"text": "Robert Nakamura", "label": "FULLNAME", "start": 31, "end": 46}, {"text": "robertnakamura@gmail.com", "label": "EMAIL", "start": 87, "end": 111}, {"text": "9680 8028 4759 8899", "label": "CREDIT_CARD", "start": 121, "end": 140}, {"text": "9539 Oak Ave", "label": "ADDRESS", "start": 56, "end": 68}]}
+{"text": "I live at 356 Cedar Ln, Phoenix.", "entities": [{"text": "356 Cedar Ln", "label": "ADDRESS", "start": 10, "end": 22}]}
+{"text": "I'm concerned about hypertension, my mother also had it.", "entities": [{"text": "hypertension", "label": "HEALTH_CONDITION", "start": 20, "end": 32}]}
+{"text": "What are the best practices for REST API design?", "entities": []}
+{"text": "What are the best practices for REST API design?", "entities": []}
+{"text": "The payment was declined on card 6236 6692 2063 9882.", "entities": [{"text": "6236 6692 2063 9882", "label": "CREDIT_CARD", "start": 33, "end": 52}]}
+{"text": "You can reach me at michael.nakamura76@gmail.com for further details.", "entities": [{"text": "michael.nakamura76@gmail.com", "label": "EMAIL", "start": 20, "end": 48}]}
+{"text": "I was diagnosed with multiple sclerosis last year and take atorvastatin daily.", "entities": [{"text": "multiple sclerosis", "label": "HEALTH_CONDITION", "start": 21, "end": 39}, {"text": "atorvastatin", "label": "MEDICATION", "start": 59, "end": 71}]}
+{"text": "Please charge 2208 3053 6194 2215 for the subscription renewal.", "entities": [{"text": "2208 3053 6194 2215", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "Please charge 5566-5089-2858-1424 for the subscription renewal.", "entities": [{"text": "5566-5089-2858-1424", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "What is the CAP theorem in distributed systems?", "entities": []}
+{"text": "I tried calling (229) 147-6314 but got no answer.", "entities": [{"text": "(229) 147-6314", "label": "PHONE", "start": 16, "end": 30}]}
+{"text": "Patient David Patel, DOB 10-08-1951, SSN 679-74-6269, presents with coronary artery disease. Current medication: lisinopril. Contact: (591) 900-6883.", "entities": [{"text": "David Patel", "label": "FULLNAME", "start": 8, "end": 19}, {"text": "(591) 900-6883", "label": "PHONE", "start": 134, "end": 148}, {"text": "679-74-6269", "label": "SSN", "start": 41, "end": 52}, {"text": "10-08-1951", "label": "DATE_OF_BIRTH", "start": 25, "end": 35}, {"text": "coronary artery disease", "label": "HEALTH_CONDITION", "start": 68, "end": 91}, {"text": "lisinopril", "label": "MEDICATION", "start": 113, "end": 123}]}
+{"text": "My card number is 3007-5382-8366-5061, expiration 12/27.", "entities": [{"text": "3007-5382-8366-5061", "label": "CREDIT_CARD", "start": 18, "end": 37}]}
+{"text": "Forward my mail to 9858 Washington Ave, Toronto 13883.", "entities": [{"text": "9858 Washington Ave", "label": "ADDRESS", "start": 19, "end": 38}]}
+{"text": "My birthday 02-09-1992 is coming up next month.", "entities": [{"text": "02-09-1992", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "The symptoms of rheumatoid arthritis started showing after I turned 34.", "entities": [{"text": "rheumatoid arthritis", "label": "HEALTH_CONDITION", "start": 16, "end": 36}]}
+{"text": "The invoice should be sent to johnwang@icloud.com for processing.", "entities": [{"text": "johnwang@icloud.com", "label": "EMAIL", "start": 30, "end": 49}]}
+{"text": "I was diagnosed with asthma last year and take gabapentin daily.", "entities": [{"text": "asthma", "label": "HEALTH_CONDITION", "start": 21, "end": 27}, {"text": "gabapentin", "label": "MEDICATION", "start": 47, "end": 57}]}
+{"text": "I've been managing bipolar disorder with amlodipine for three years.", "entities": [{"text": "bipolar disorder", "label": "HEALTH_CONDITION", "start": 19, "end": 35}, {"text": "amlodipine", "label": "MEDICATION", "start": 41, "end": 51}]}
+{"text": "My SSN 139-46-8740 was compromised in the data breach.", "entities": [{"text": "139-46-8740", "label": "SSN", "start": 7, "end": 18}]}
+{"text": "Contact Christopher Anderson at christopher.anderson@icloud.com regarding the project update.", "entities": [{"text": "christopher.anderson@icloud.com", "label": "EMAIL", "start": 32, "end": 63}, {"text": "Christopher Anderson", "label": "FULLNAME", "start": 8, "end": 28}]}
+{"text": "Please verify identity using SSN 771-99-7421.", "entities": [{"text": "771-99-7421", "label": "SSN", "start": 33, "end": 44}]}
+{"text": "Hi, I'm William Davis. My email is william_davis@hotmail.com and my phone is +1-855-361-9761. I was recently diagnosed with anxiety disorder.", "entities": [{"text": "William Davis", "label": "FULLNAME", "start": 8, "end": 21}, {"text": "william_davis@hotmail.com", "label": "EMAIL", "start": 35, "end": 60}, {"text": "+1-855-361-9761", "label": "PHONE", "start": 77, "end": 92}, {"text": "anxiety disorder", "label": "HEALTH_CONDITION", "start": 124, "end": 140}]}
+{"text": "The pharmacy number is 329-859-7897, they close at 8.", "entities": [{"text": "329-859-7897", "label": "PHONE", "start": 23, "end": 35}]}
+{"text": "I live at 9828 Park Ave, Paris.", "entities": [{"text": "9828 Park Ave", "label": "ADDRESS", "start": 10, "end": 23}]}
+{"text": "Connect to the VPN using 178.188.232.244 as the gateway.", "entities": [{"text": "178.188.232.244", "label": "IP_ADDRESS", "start": 25, "end": 40}]}
+{"text": "Please charge 6139-7861-3481-7765 for the subscription renewal.", "entities": [{"text": "6139-7861-3481-7765", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "My alternate email jennifer.santos@yahoo.com might be more reliable.", "entities": [{"text": "jennifer.santos@yahoo.com", "label": "EMAIL", "start": 19, "end": 44}]}
+{"text": "The property at 6016 Pine Rd, Tokyo was recently appraised.", "entities": [{"text": "6016 Pine Rd", "label": "ADDRESS", "start": 16, "end": 28}]}
+{"text": "The payment was declined on card 8202-7809-8933-8609.", "entities": [{"text": "8202-7809-8933-8609", "label": "CREDIT_CARD", "start": 33, "end": 52}]}
+{"text": "The symptoms of hepatitis B started showing after I turned 41.", "entities": [{"text": "hepatitis B", "label": "HEALTH_CONDITION", "start": 16, "end": 27}]}
+{"text": "I recently tested positive for Crohn's disease and my doctor prescribed metformin.", "entities": [{"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 31, "end": 46}, {"text": "metformin", "label": "MEDICATION", "start": 72, "end": 81}]}
+{"text": "I was born on 1956-06-21 in London.", "entities": [{"text": "1956-06-21", "label": "DATE_OF_BIRTH", "start": 14, "end": 24}]}
+{"text": "I was born on 12-03-2002 in Seoul.", "entities": [{"text": "12-03-2002", "label": "DATE_OF_BIRTH", "start": 14, "end": 24}]}
+{"text": "My SSN 889-79-9626 was compromised in the data breach.", "entities": [{"text": "889-79-9626", "label": "SSN", "start": 7, "end": 18}]}
+{"text": "What is the difference between supervised and unsupervised learning?", "entities": []}
+{"text": "My contact email is elizabeth.taylor23@gmail.com, feel free to write anytime.", "entities": [{"text": "elizabeth.taylor23@gmail.com", "label": "EMAIL", "start": 20, "end": 48}]}
+{"text": "Dear Dr. Smith, I'm Jean Davis (jean_davis@hotmail.com). My depression has been getting worse despite atorvastatin. I live at 1909 Forest Ln, Seoul. You can reach me at (996) 369-9571.", "entities": [{"text": "Jean Davis", "label": "FULLNAME", "start": 20, "end": 30}, {"text": "jean_davis@hotmail.com", "label": "EMAIL", "start": 32, "end": 54}, {"text": "(996) 369-9571", "label": "PHONE", "start": 169, "end": 183}, {"text": "1909 Forest Ln", "label": "ADDRESS", "start": 126, "end": 140}, {"text": "depression", "label": "HEALTH_CONDITION", "start": 60, "end": 70}, {"text": "atorvastatin", "label": "MEDICATION", "start": 102, "end": 114}]}
+{"text": "I live at 380 Jefferson Blvd, São Paulo.", "entities": [{"text": "380 Jefferson Blvd", "label": "ADDRESS", "start": 10, "end": 28}]}
+{"text": "My social security number is 590-90-3986, registered in Texas.", "entities": [{"text": "590-90-3986", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "I tried calling (824) 857-2625 but got no answer.", "entities": [{"text": "(824) 857-2625", "label": "PHONE", "start": 16, "end": 30}]}
+{"text": "The symptoms of chronic kidney disease started showing after I turned 69.", "entities": [{"text": "chronic kidney disease", "label": "HEALTH_CONDITION", "start": 16, "end": 38}]}
+{"text": "The property at 1774 Maple Dr, Chicago was recently appraised.", "entities": [{"text": "1774 Maple Dr", "label": "ADDRESS", "start": 16, "end": 29}]}
+{"text": "What are the pros and cons of microservices architecture?", "entities": []}
+{"text": "My date of birth is 08-19-1997.", "entities": [{"text": "08-19-1997", "label": "DATE_OF_BIRTH", "start": 20, "end": 30}]}
+{"text": "You can call me at +1-229-498-6507 anytime after 5pm.", "entities": [{"text": "+1-229-498-6507", "label": "PHONE", "start": 19, "end": 34}]}
+{"text": "I registered with linda.taylor9@gmail.com but haven't received the confirmation.", "entities": [{"text": "linda.taylor9@gmail.com", "label": "EMAIL", "start": 18, "end": 41}]}
+{"text": "The 177.179.219.43 address was flagged for unusual activity.", "entities": [{"text": "177.179.219.43", "label": "IP_ADDRESS", "start": 4, "end": 18}]}
+{"text": "I need help writing a Python function to sort a list.", "entities": []}
+{"text": "What books would you recommend for learning machine learning?", "entities": []}
+{"text": "The payment was declined on card 2795 7824 6040 1436.", "entities": [{"text": "2795 7824 6040 1436", "label": "CREDIT_CARD", "start": 33, "end": 52}]}
+{"text": "I recently tested positive for multiple sclerosis and my doctor prescribed albuterol.", "entities": [{"text": "multiple sclerosis", "label": "HEALTH_CONDITION", "start": 31, "end": 49}, {"text": "albuterol", "label": "MEDICATION", "start": 75, "end": 84}]}
+{"text": "My SSN 659-53-3868 was compromised in the data breach.", "entities": [{"text": "659-53-3868", "label": "SSN", "start": 7, "end": 18}]}
+{"text": "DOB: 1993-10-21, please use this for the registration.", "entities": [{"text": "1993-10-21", "label": "DATE_OF_BIRTH", "start": 5, "end": 15}]}
+{"text": "Reach me on my cell: 395-713-9327.", "entities": [{"text": "395-713-9327", "label": "PHONE", "start": 21, "end": 33}]}
+{"text": "I live at 8819 Jefferson Blvd, São Paulo.", "entities": [{"text": "8819 Jefferson Blvd", "label": "ADDRESS", "start": 10, "end": 29}]}
+{"text": "I've been using priya.wilson13@outlook.com for over ten years now.", "entities": [{"text": "priya.wilson13@outlook.com", "label": "EMAIL", "start": 16, "end": 42}]}
+{"text": "Living with chronic kidney disease has been difficult, especially since starting levothyroxine.", "entities": [{"text": "chronic kidney disease", "label": "HEALTH_CONDITION", "start": 12, "end": 34}, {"text": "levothyroxine", "label": "MEDICATION", "start": 81, "end": 94}]}
+{"text": "My date of birth is 04-22-1992.", "entities": [{"text": "04-22-1992", "label": "DATE_OF_BIRTH", "start": 20, "end": 30}]}
+{"text": "Account holder: Yuki Lee, email: yuki.lee14@protonmail.com, IP: 58.67.108.188. Last login from 6709 Main St, Tokyo. Card on file: 6535 8105 3192 6615.", "entities": [{"text": "Yuki Lee", "label": "FULLNAME", "start": 16, "end": 24}, {"text": "yuki.lee14@protonmail.com", "label": "EMAIL", "start": 33, "end": 58}, {"text": "6535 8105 3192 6615", "label": "CREDIT_CARD", "start": 130, "end": 149}, {"text": "6709 Main St", "label": "ADDRESS", "start": 95, "end": 107}, {"text": "58.67.108.188", "label": "IP_ADDRESS", "start": 64, "end": 77}]}
+{"text": "I tried calling 313-390-8972 but got no answer.", "entities": [{"text": "313-390-8972", "label": "PHONE", "start": 16, "end": 28}]}
+{"text": "Forward my mail to 1062 Jefferson Blvd, Los Angeles 19742.", "entities": [{"text": "1062 Jefferson Blvd", "label": "ADDRESS", "start": 19, "end": 38}]}
+{"text": "I tried calling +1-558-329-2124 but got no answer.", "entities": [{"text": "+1-558-329-2124", "label": "PHONE", "start": 16, "end": 31}]}
+{"text": "My birthday 1983-09-24 is coming up next month.", "entities": [{"text": "1983-09-24", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "Hi, I'm Maria Miller. My email is maria.miller@company.com and my phone is 951-741-2252. I was recently diagnosed with Parkinson's disease.", "entities": [{"text": "Maria Miller", "label": "FULLNAME", "start": 8, "end": 20}, {"text": "maria.miller@company.com", "label": "EMAIL", "start": 34, "end": 58}, {"text": "951-741-2252", "label": "PHONE", "start": 75, "end": 87}, {"text": "Parkinson's disease", "label": "HEALTH_CONDITION", "start": 119, "end": 138}]}
+{"text": "The payment was declined on card 7044-8657-3126-2412.", "entities": [{"text": "7044-8657-3126-2412", "label": "CREDIT_CARD", "start": 33, "end": 52}]}
+{"text": "I need to update my SSN on file, it's 833-68-1605.", "entities": [{"text": "833-68-1605", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "Connect to the VPN using 5.63.80.113 as the gateway.", "entities": [{"text": "5.63.80.113", "label": "IP_ADDRESS", "start": 25, "end": 36}]}
+{"text": "Can you explain how photosynthesis works?", "entities": []}
+{"text": "I found an unauthorized charge on 6781 1797 1828 5609.", "entities": [{"text": "6781 1797 1828 5609", "label": "CREDIT_CARD", "start": 34, "end": 53}]}
+{"text": "The form requires SSN: 696-94-3317 for verification.", "entities": [{"text": "696-94-3317", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "My home address is 8773 Hill St in Berlin.", "entities": [{"text": "8773 Hill St", "label": "ADDRESS", "start": 19, "end": 31}]}
+{"text": "The server at 158.226.111.23 seems to be down.", "entities": [{"text": "158.226.111.23", "label": "IP_ADDRESS", "start": 14, "end": 28}]}
+{"text": "I've been using william_patel@company.com for over ten years now.", "entities": [{"text": "william_patel@company.com", "label": "EMAIL", "start": 16, "end": 41}]}
+{"text": "Please send the report to elizabeth.johnson32@protonmail.com by end of day.", "entities": [{"text": "elizabeth.johnson32@protonmail.com", "label": "EMAIL", "start": 26, "end": 60}]}
+{"text": "I've been managing rheumatoid arthritis with atorvastatin for three years.", "entities": [{"text": "rheumatoid arthritis", "label": "HEALTH_CONDITION", "start": 19, "end": 39}, {"text": "atorvastatin", "label": "MEDICATION", "start": 45, "end": 57}]}
+{"text": "I tried calling (272) 803-4824 but got no answer.", "entities": [{"text": "(272) 803-4824", "label": "PHONE", "start": 16, "end": 30}]}
+{"text": "Please charge 2680 2311 6372 5843 for the subscription renewal.", "entities": [{"text": "2680 2311 6372 5843", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "My home address is 7155 Forest Ln in Phoenix.", "entities": [{"text": "7155 Forest Ln", "label": "ADDRESS", "start": 19, "end": 33}]}
+{"text": "My card number is 7563 1838 4189 6939, expiration 12/27.", "entities": [{"text": "7563 1838 4189 6939", "label": "CREDIT_CARD", "start": 18, "end": 37}]}
+{"text": "Account holder: Jessica Martin, email: jessicamartin4@yahoo.com, IP: 140.88.241.245. Last login from 9412 Washington Ave, Shanghai. Card on file: 4949-9185-2163-9655.", "entities": [{"text": "Jessica Martin", "label": "FULLNAME", "start": 16, "end": 30}, {"text": "jessicamartin4@yahoo.com", "label": "EMAIL", "start": 39, "end": 63}, {"text": "4949-9185-2163-9655", "label": "CREDIT_CARD", "start": 146, "end": 165}, {"text": "9412 Washington Ave", "label": "ADDRESS", "start": 101, "end": 120}, {"text": "140.88.241.245", "label": "IP_ADDRESS", "start": 69, "end": 83}]}
+{"text": "Can you review my essay on climate change?", "entities": []}
+{"text": "I registered with christopherkim@gmail.com but haven't received the confirmation.", "entities": [{"text": "christopherkim@gmail.com", "label": "EMAIL", "start": 18, "end": 42}]}
+{"text": "My home IP address is 16.141.64.180, can you whitelist it?", "entities": [{"text": "16.141.64.180", "label": "IP_ADDRESS", "start": 22, "end": 35}]}
+{"text": "My doctor says I have Crohn's disease, which runs in my family.", "entities": [{"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 22, "end": 37}]}
+{"text": "Reach me on my cell: (417) 258-8900.", "entities": [{"text": "(417) 258-8900", "label": "PHONE", "start": 21, "end": 35}]}
+{"text": "The invoice should be sent to ming.johnson@protonmail.com for processing.", "entities": [{"text": "ming.johnson@protonmail.com", "label": "EMAIL", "start": 30, "end": 57}]}
+{"text": "My alternate email ahmed.moore82@company.com might be more reliable.", "entities": [{"text": "ahmed.moore82@company.com", "label": "EMAIL", "start": 19, "end": 44}]}
+{"text": "The pharmacy number is 318-199-4846, they close at 8.", "entities": [{"text": "318-199-4846", "label": "PHONE", "start": 23, "end": 35}]}
+{"text": "The emergency contact is 570-750-8532, please save it.", "entities": [{"text": "570-750-8532", "label": "PHONE", "start": 25, "end": 37}]}
+{"text": "The symptoms of glaucoma started showing after I turned 59.", "entities": [{"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 16, "end": 24}]}
+{"text": "I need help writing a Python function to sort a list.", "entities": []}
+{"text": "I'm concerned about hypertension, my mother also had it.", "entities": [{"text": "hypertension", "label": "HEALTH_CONDITION", "start": 20, "end": 32}]}
+{"text": "I need to cancel card ending in 7329-9261-8378-5582.", "entities": [{"text": "7329-9261-8378-5582", "label": "CREDIT_CARD", "start": 32, "end": 51}]}
+{"text": "What is the CAP theorem in distributed systems?", "entities": []}
+{"text": "I live at 7209 Lake Dr, Toronto.", "entities": [{"text": "7209 Lake Dr", "label": "ADDRESS", "start": 10, "end": 22}]}
+{"text": "My social security number is 580-67-1086, registered in California.", "entities": [{"text": "580-67-1086", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "The server at 221.44.224.222 seems to be down.", "entities": [{"text": "221.44.224.222", "label": "IP_ADDRESS", "start": 14, "end": 28}]}
+{"text": "I've been using rajsmith@outlook.com for over ten years now.", "entities": [{"text": "rajsmith@outlook.com", "label": "EMAIL", "start": 16, "end": 36}]}
+{"text": "My alternate email johnhernandez@yahoo.com might be more reliable.", "entities": [{"text": "johnhernandez@yahoo.com", "label": "EMAIL", "start": 19, "end": 42}]}
+{"text": "Card 3255 9674 7012 7521 was used for the online purchase yesterday.", "entities": [{"text": "3255 9674 7012 7521", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "The emergency contact is 520-537-6120, please save it.", "entities": [{"text": "520-537-6120", "label": "PHONE", "start": 25, "end": 37}]}
+{"text": "You can call me at (525) 862-8749 anytime after 5pm.", "entities": [{"text": "(525) 862-8749", "label": "PHONE", "start": 19, "end": 33}]}
+{"text": "Hi, I'm Wei Miller. My email is weimiller67@company.com and my phone is 869-487-6985. I was recently diagnosed with coronary artery disease.", "entities": [{"text": "Wei Miller", "label": "FULLNAME", "start": 8, "end": 18}, {"text": "weimiller67@company.com", "label": "EMAIL", "start": 32, "end": 55}, {"text": "869-487-6985", "label": "PHONE", "start": 72, "end": 84}, {"text": "coronary artery disease", "label": "HEALTH_CONDITION", "start": 116, "end": 139}]}
+{"text": "The server at 36.105.105.207 seems to be down.", "entities": [{"text": "36.105.105.207", "label": "IP_ADDRESS", "start": 14, "end": 28}]}
+{"text": "I recently tested positive for hypertension and my doctor prescribed amlodipine.", "entities": [{"text": "hypertension", "label": "HEALTH_CONDITION", "start": 31, "end": 43}, {"text": "amlodipine", "label": "MEDICATION", "start": 69, "end": 79}]}
+{"text": "I found an unauthorized charge on 3697 3653 6286 4694.", "entities": [{"text": "3697 3653 6286 4694", "label": "CREDIT_CARD", "start": 34, "end": 53}]}
+{"text": "I was born on 08-19-1977 in New York.", "entities": [{"text": "08-19-1977", "label": "DATE_OF_BIRTH", "start": 14, "end": 24}]}
+{"text": "Explain how HTTPS encryption works.", "entities": []}
+{"text": "DOB: 02/27/1996, please use this for the registration.", "entities": [{"text": "02/27/1996", "label": "DATE_OF_BIRTH", "start": 5, "end": 15}]}
+{"text": "The property at 9470 Jefferson Blvd, London was recently appraised.", "entities": [{"text": "9470 Jefferson Blvd", "label": "ADDRESS", "start": 16, "end": 35}]}
+{"text": "Forward my mail to 7946 Sunset Blvd, Tokyo 89220.", "entities": [{"text": "7946 Sunset Blvd", "label": "ADDRESS", "start": 19, "end": 35}]}
+{"text": "The property at 8179 Maple Dr, Chicago was recently appraised.", "entities": [{"text": "8179 Maple Dr", "label": "ADDRESS", "start": 16, "end": 29}]}
+{"text": "The form requires SSN: 627-60-9897 for verification.", "entities": [{"text": "627-60-9897", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "My birthday 09/06/1985 is coming up next month.", "entities": [{"text": "09/06/1985", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "I registered with raj.thomas90@gmail.com but haven't received the confirmation.", "entities": [{"text": "raj.thomas90@gmail.com", "label": "EMAIL", "start": 18, "end": 40}]}
+{"text": "I live at 8016 Lake Dr, Seoul.", "entities": [{"text": "8016 Lake Dr", "label": "ADDRESS", "start": 10, "end": 22}]}
+{"text": "I was diagnosed with coronary artery disease last year and take levothyroxine daily.", "entities": [{"text": "coronary artery disease", "label": "HEALTH_CONDITION", "start": 21, "end": 44}, {"text": "levothyroxine", "label": "MEDICATION", "start": 64, "end": 77}]}
+{"text": "I need to file an insurance claim. Name: Barbara Mueller, SSN: 258-15-3518, DOB: 02-26-1995, Condition: glaucoma. Phone: 205-438-8640.", "entities": [{"text": "Barbara Mueller", "label": "FULLNAME", "start": 41, "end": 56}, {"text": "205-438-8640", "label": "PHONE", "start": 121, "end": 133}, {"text": "258-15-3518", "label": "SSN", "start": 63, "end": 74}, {"text": "02-26-1995", "label": "DATE_OF_BIRTH", "start": 81, "end": 91}, {"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 104, "end": 112}]}
+{"text": "The form requires SSN: 724-30-6962 for verification.", "entities": [{"text": "724-30-6962", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "The pharmacy number is +1-305-993-1200, they close at 8.", "entities": [{"text": "+1-305-993-1200", "label": "PHONE", "start": 23, "end": 38}]}
+{"text": "Can you help me understand my bipolar disorder treatment options with lisinopril?", "entities": [{"text": "bipolar disorder", "label": "HEALTH_CONDITION", "start": 30, "end": 46}, {"text": "lisinopril", "label": "MEDICATION", "start": 70, "end": 80}]}
+{"text": "I registered with jennifer.anderson@protonmail.com but haven't received the confirmation.", "entities": [{"text": "jennifer.anderson@protonmail.com", "label": "EMAIL", "start": 18, "end": 50}]}
+{"text": "Please ship the package to 8137 Lincoln St, London.", "entities": [{"text": "8137 Lincoln St", "label": "ADDRESS", "start": 27, "end": 42}]}
+{"text": "I need to file an insurance claim. Name: Joseph Hassan, SSN: 856-24-2556, DOB: 06-15-1989, Condition: Crohn's disease. Phone: (240) 972-5760.", "entities": [{"text": "Joseph Hassan", "label": "FULLNAME", "start": 41, "end": 54}, {"text": "(240) 972-5760", "label": "PHONE", "start": 126, "end": 140}, {"text": "856-24-2556", "label": "SSN", "start": 61, "end": 72}, {"text": "06-15-1989", "label": "DATE_OF_BIRTH", "start": 79, "end": 89}, {"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 102, "end": 117}]}
+{"text": "I recently tested positive for hypertension and my doctor prescribed sertraline.", "entities": [{"text": "hypertension", "label": "HEALTH_CONDITION", "start": 31, "end": 43}, {"text": "sertraline", "label": "MEDICATION", "start": 69, "end": 79}]}
+{"text": "Please verify identity using SSN 539-10-6780.", "entities": [{"text": "539-10-6780", "label": "SSN", "start": 33, "end": 44}]}
+{"text": "I live at 9386 Lincoln St, Berlin.", "entities": [{"text": "9386 Lincoln St", "label": "ADDRESS", "start": 10, "end": 25}]}
+{"text": "I've been using fatimapatel@icloud.com for over ten years now.", "entities": [{"text": "fatimapatel@icloud.com", "label": "EMAIL", "start": 16, "end": 38}]}
+{"text": "What is the time complexity of merge sort?", "entities": []}
+{"text": "Card 7001-6933-7272-1530 was used for the online purchase yesterday.", "entities": [{"text": "7001-6933-7272-1530", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "The invoice should be sent to jeanlee53@hotmail.com for processing.", "entities": [{"text": "jeanlee53@hotmail.com", "label": "EMAIL", "start": 30, "end": 51}]}
+{"text": "Card 8531 9734 6608 9950 was used for the online purchase yesterday.", "entities": [{"text": "8531 9734 6608 9950", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "Please update my records: name Karen Patel, address 9429 Sunset Blvd, Moscow, email karen_patel48@protonmail.com. My card 9680-5888-7768-1885 should be charged for the visit.", "entities": [{"text": "Karen Patel", "label": "FULLNAME", "start": 31, "end": 42}, {"text": "karen_patel48@protonmail.com", "label": "EMAIL", "start": 84, "end": 112}, {"text": "9680-5888-7768-1885", "label": "CREDIT_CARD", "start": 122, "end": 141}, {"text": "9429 Sunset Blvd", "label": "ADDRESS", "start": 52, "end": 68}]}
+{"text": "My social security number is 496-62-6543, registered in Illinois.", "entities": [{"text": "496-62-6543", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "Help me understand the concept of recursion with an example.", "entities": []}
+{"text": "Help me understand the concept of recursion with an example?", "entities": []}
+{"text": "Contact William Kumar at william_kumar@yahoo.com regarding the project update.", "entities": [{"text": "william_kumar@yahoo.com", "label": "EMAIL", "start": 25, "end": 48}, {"text": "William Kumar", "label": "FULLNAME", "start": 8, "end": 21}]}
+{"text": "My birthday 11-10-1965 is coming up next month.", "entities": [{"text": "11-10-1965", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "Hi, I'm Carlos Patel. My email is carlospatel@yahoo.com and my phone is +1-912-843-1960. I was recently diagnosed with Parkinson's disease.", "entities": [{"text": "Carlos Patel", "label": "FULLNAME", "start": 8, "end": 20}, {"text": "carlospatel@yahoo.com", "label": "EMAIL", "start": 34, "end": 55}, {"text": "+1-912-843-1960", "label": "PHONE", "start": 72, "end": 87}, {"text": "Parkinson's disease", "label": "HEALTH_CONDITION", "start": 119, "end": 138}]}
+{"text": "My doctor says I have glaucoma, which runs in my family.", "entities": [{"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 22, "end": 30}]}
+{"text": "My date of birth is 1987-10-07.", "entities": [{"text": "1987-10-07", "label": "DATE_OF_BIRTH", "start": 20, "end": 30}]}
+{"text": "The payment was declined on card 7955 2293 8055 3956.", "entities": [{"text": "7955 2293 8055 3956", "label": "CREDIT_CARD", "start": 33, "end": 52}]}
+{"text": "Patient Robert Liu, DOB 1995-04-21, SSN 496-63-6122, presents with coronary artery disease. Current medication: lisinopril. Contact: (443) 623-5712.", "entities": [{"text": "Robert Liu", "label": "FULLNAME", "start": 8, "end": 18}, {"text": "(443) 623-5712", "label": "PHONE", "start": 133, "end": 147}, {"text": "496-63-6122", "label": "SSN", "start": 40, "end": 51}, {"text": "1995-04-21", "label": "DATE_OF_BIRTH", "start": 24, "end": 34}, {"text": "coronary artery disease", "label": "HEALTH_CONDITION", "start": 67, "end": 90}, {"text": "lisinopril", "label": "MEDICATION", "start": 112, "end": 122}]}
+{"text": "My office number is (262) 590-7580, extension 42.", "entities": [{"text": "(262) 590-7580", "label": "PHONE", "start": 20, "end": 34}]}
+{"text": "My card number is 3194 5333 6992 7606, expiration 12/27.", "entities": [{"text": "3194 5333 6992 7606", "label": "CREDIT_CARD", "start": 18, "end": 37}]}
+{"text": "You can call me at (629) 701-3531 anytime after 5pm.", "entities": [{"text": "(629) 701-3531", "label": "PHONE", "start": 19, "end": 33}]}
+{"text": "Reach me on my cell: 662-615-4629.", "entities": [{"text": "662-615-4629", "label": "PHONE", "start": 21, "end": 33}]}
+{"text": "Contact Linda Jones at lindajones@company.com regarding the project update.", "entities": [{"text": "lindajones@company.com", "label": "EMAIL", "start": 23, "end": 45}, {"text": "Linda Jones", "label": "FULLNAME", "start": 8, "end": 19}]}
+{"text": "How do I configure a Docker container for a Node.js app?", "entities": []}
+{"text": "Patient David Lopez, DOB 01/22/1953, SSN 998-64-1209, presents with hypertension. Current medication: atorvastatin. Contact: (775) 591-7839.", "entities": [{"text": "David Lopez", "label": "FULLNAME", "start": 8, "end": 19}, {"text": "(775) 591-7839", "label": "PHONE", "start": 125, "end": 139}, {"text": "998-64-1209", "label": "SSN", "start": 41, "end": 52}, {"text": "01/22/1953", "label": "DATE_OF_BIRTH", "start": 25, "end": 35}, {"text": "hypertension", "label": "HEALTH_CONDITION", "start": 68, "end": 80}, {"text": "atorvastatin", "label": "MEDICATION", "start": 102, "end": 114}]}
+{"text": "Card 6776-8126-5498-1939 was used for the online purchase yesterday.", "entities": [{"text": "6776-8126-5498-1939", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "Dear Dr. Smith, I'm James Suzuki (jamessuzuki@protonmail.com). My hepatitis B has been getting worse despite amlodipine. I live at 1210 Elm Blvd, Berlin. You can reach me at 708-244-6425.", "entities": [{"text": "James Suzuki", "label": "FULLNAME", "start": 20, "end": 32}, {"text": "jamessuzuki@protonmail.com", "label": "EMAIL", "start": 34, "end": 60}, {"text": "708-244-6425", "label": "PHONE", "start": 174, "end": 186}, {"text": "1210 Elm Blvd", "label": "ADDRESS", "start": 131, "end": 144}, {"text": "hepatitis B", "label": "HEALTH_CONDITION", "start": 66, "end": 77}, {"text": "amlodipine", "label": "MEDICATION", "start": 109, "end": 119}]}
+{"text": "The pharmacy number is (338) 987-8564, they close at 8.", "entities": [{"text": "(338) 987-8564", "label": "PHONE", "start": 23, "end": 37}]}
+{"text": "My doctor says I have hypertension, which runs in my family.", "entities": [{"text": "hypertension", "label": "HEALTH_CONDITION", "start": 22, "end": 34}]}
+{"text": "The pharmacy number is (440) 746-5708, they close at 8.", "entities": [{"text": "(440) 746-5708", "label": "PHONE", "start": 23, "end": 37}]}
+{"text": "What are the main differences between SQL and NoSQL databases?", "entities": []}
+{"text": "I'm concerned about lupus, my mother also had it.", "entities": [{"text": "lupus", "label": "HEALTH_CONDITION", "start": 20, "end": 25}]}
+{"text": "My home address is 2319 Pine Rd in New York.", "entities": [{"text": "2319 Pine Rd", "label": "ADDRESS", "start": 19, "end": 31}]}
+{"text": "The form requires SSN: 761-95-7937 for verification.", "entities": [{"text": "761-95-7937", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "Reach me on my cell: +1-329-584-2874.", "entities": [{"text": "+1-329-584-2874", "label": "PHONE", "start": 21, "end": 36}]}
+{"text": "I recently tested positive for hepatitis B and my doctor prescribed metoprolol.", "entities": [{"text": "hepatitis B", "label": "HEALTH_CONDITION", "start": 31, "end": 42}, {"text": "metoprolol", "label": "MEDICATION", "start": 68, "end": 78}]}
+{"text": "How do I configure a Docker container for a Node.js app?", "entities": []}
+{"text": "How does a neural network learn from training data?", "entities": []}
+{"text": "Hi, I'm David Dubois. My email is daviddubois@yahoo.com and my phone is (455) 133-8478. I was recently diagnosed with asthma.", "entities": [{"text": "David Dubois", "label": "FULLNAME", "start": 8, "end": 20}, {"text": "daviddubois@yahoo.com", "label": "EMAIL", "start": 34, "end": 55}, {"text": "(455) 133-8478", "label": "PHONE", "start": 72, "end": 86}, {"text": "asthma", "label": "HEALTH_CONDITION", "start": 118, "end": 124}]}
+{"text": "The server at 221.216.67.123 seems to be down.", "entities": [{"text": "221.216.67.123", "label": "IP_ADDRESS", "start": 14, "end": 28}]}
+{"text": "My alternate email susan.chen84@hotmail.com might be more reliable.", "entities": [{"text": "susan.chen84@hotmail.com", "label": "EMAIL", "start": 19, "end": 43}]}
+{"text": "Dear Dr. Smith, I'm Fatima Johnson (fatima_johnson15@gmail.com). My breast cancer has been getting worse despite amlodipine. I live at 5242 Elm Blvd, Paris. You can reach me at 523-522-6785.", "entities": [{"text": "Fatima Johnson", "label": "FULLNAME", "start": 20, "end": 34}, {"text": "fatima_johnson15@gmail.com", "label": "EMAIL", "start": 36, "end": 62}, {"text": "523-522-6785", "label": "PHONE", "start": 177, "end": 189}, {"text": "5242 Elm Blvd", "label": "ADDRESS", "start": 135, "end": 148}, {"text": "breast cancer", "label": "HEALTH_CONDITION", "start": 68, "end": 81}, {"text": "amlodipine", "label": "MEDICATION", "start": 113, "end": 123}]}
+{"text": "The payment was declined on card 9238-1907-3034-9488.", "entities": [{"text": "9238-1907-3034-9488", "label": "CREDIT_CARD", "start": 33, "end": 52}]}
+{"text": "Can you help me understand my glaucoma treatment options with albuterol?", "entities": [{"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 30, "end": 38}, {"text": "albuterol", "label": "MEDICATION", "start": 62, "end": 71}]}
+{"text": "Patient Patricia Kumar, DOB 08/11/1976, SSN 176-35-3230, presents with depression. Current medication: lisinopril. Contact: +1-467-971-6161.", "entities": [{"text": "Patricia Kumar", "label": "FULLNAME", "start": 8, "end": 22}, {"text": "+1-467-971-6161", "label": "PHONE", "start": 124, "end": 139}, {"text": "176-35-3230", "label": "SSN", "start": 44, "end": 55}, {"text": "08/11/1976", "label": "DATE_OF_BIRTH", "start": 28, "end": 38}, {"text": "depression", "label": "HEALTH_CONDITION", "start": 71, "end": 81}, {"text": "lisinopril", "label": "MEDICATION", "start": 103, "end": 113}]}
+{"text": "Please verify identity using SSN 881-30-5469.", "entities": [{"text": "881-30-5469", "label": "SSN", "start": 33, "end": 44}]}
+{"text": "My doctor says I have Parkinson's disease, which runs in my family.", "entities": [{"text": "Parkinson's disease", "label": "HEALTH_CONDITION", "start": 22, "end": 41}]}
+{"text": "My phone number (513) 779-7046 has changed recently.", "entities": [{"text": "(513) 779-7046", "label": "PHONE", "start": 16, "end": 30}]}
+{"text": "The 44.165.149.75 address was flagged for unusual activity.", "entities": [{"text": "44.165.149.75", "label": "IP_ADDRESS", "start": 4, "end": 17}]}
+{"text": "My home address is 6324 River Rd in Toronto.", "entities": [{"text": "6324 River Rd", "label": "ADDRESS", "start": 19, "end": 32}]}
+{"text": "I've been using min-ho_wang9@outlook.com for over ten years now.", "entities": [{"text": "min-ho_wang9@outlook.com", "label": "EMAIL", "start": 16, "end": 40}]}
+{"text": "What is the time complexity of merge sort?", "entities": []}
+{"text": "Can you help me understand my rheumatoid arthritis treatment options with gabapentin?", "entities": [{"text": "rheumatoid arthritis", "label": "HEALTH_CONDITION", "start": 30, "end": 50}, {"text": "gabapentin", "label": "MEDICATION", "start": 74, "end": 84}]}
+{"text": "My office number is 926-262-6091, extension 42.", "entities": [{"text": "926-262-6091", "label": "PHONE", "start": 20, "end": 32}]}
+{"text": "I registered with christopherkumar94@yahoo.com but haven't received the confirmation.", "entities": [{"text": "christopherkumar94@yahoo.com", "label": "EMAIL", "start": 18, "end": 46}]}
+{"text": "Reach me on my cell: (680) 552-5961.", "entities": [{"text": "(680) 552-5961", "label": "PHONE", "start": 21, "end": 35}]}
+{"text": "I found an unauthorized charge on 5331 8932 4150 5038.", "entities": [{"text": "5331 8932 4150 5038", "label": "CREDIT_CARD", "start": 34, "end": 53}]}
+{"text": "The property at 1420 Lake Dr, Los Angeles was recently appraised.", "entities": [{"text": "1420 Lake Dr", "label": "ADDRESS", "start": 16, "end": 28}]}
+{"text": "My social security number is 667-12-7397, registered in Florida.", "entities": [{"text": "667-12-7397", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "I need to file an insurance claim. Name: Min-ho Johnson, SSN: 940-33-9369, DOB: 04/13/1974, Condition: depression. Phone: 620-715-3338.", "entities": [{"text": "Min-ho Johnson", "label": "FULLNAME", "start": 41, "end": 55}, {"text": "620-715-3338", "label": "PHONE", "start": 122, "end": 134}, {"text": "940-33-9369", "label": "SSN", "start": 62, "end": 73}, {"text": "04/13/1974", "label": "DATE_OF_BIRTH", "start": 80, "end": 90}, {"text": "depression", "label": "HEALTH_CONDITION", "start": 103, "end": 113}]}
+{"text": "I was born on 08-08-2001 in London.", "entities": [{"text": "08-08-2001", "label": "DATE_OF_BIRTH", "start": 14, "end": 24}]}
+{"text": "My card number is 4261-9341-7576-9193, expiration 12/27.", "entities": [{"text": "4261-9341-7576-9193", "label": "CREDIT_CARD", "start": 18, "end": 37}]}
+{"text": "Living with depression has been difficult, especially since starting gabapentin.", "entities": [{"text": "depression", "label": "HEALTH_CONDITION", "start": 12, "end": 22}, {"text": "gabapentin", "label": "MEDICATION", "start": 69, "end": 79}]}
+{"text": "I live at 4621 Washington Ave, Sydney.", "entities": [{"text": "4621 Washington Ave", "label": "ADDRESS", "start": 10, "end": 29}]}
+{"text": "The 195.201.250.37 address was flagged for unusual activity.", "entities": [{"text": "195.201.250.37", "label": "IP_ADDRESS", "start": 4, "end": 18}]}
+{"text": "The symptoms of rheumatoid arthritis started showing after I turned 28.", "entities": [{"text": "rheumatoid arthritis", "label": "HEALTH_CONDITION", "start": 16, "end": 36}]}
+{"text": "My office number is (207) 309-5938, extension 42.", "entities": [{"text": "(207) 309-5938", "label": "PHONE", "start": 20, "end": 34}]}
+{"text": "The server at 186.119.219.168 seems to be down.", "entities": [{"text": "186.119.219.168", "label": "IP_ADDRESS", "start": 14, "end": 29}]}
+{"text": "Can you help me understand my lupus treatment options with omeprazole?", "entities": [{"text": "lupus", "label": "HEALTH_CONDITION", "start": 30, "end": 35}, {"text": "omeprazole", "label": "MEDICATION", "start": 59, "end": 69}]}
+{"text": "My birthday 1973-02-06 is coming up next month.", "entities": [{"text": "1973-02-06", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "My phone number 555-645-8018 has changed recently.", "entities": [{"text": "555-645-8018", "label": "PHONE", "start": 16, "end": 28}]}
+{"text": "Dear Dr. Smith, I'm John Garcia (johngarcia37@outlook.com). My bipolar disorder has been getting worse despite amlodipine. I live at 4198 Hill St, Moscow. You can reach me at 467-279-7670.", "entities": [{"text": "John Garcia", "label": "FULLNAME", "start": 20, "end": 31}, {"text": "johngarcia37@outlook.com", "label": "EMAIL", "start": 33, "end": 57}, {"text": "467-279-7670", "label": "PHONE", "start": 175, "end": 187}, {"text": "4198 Hill St", "label": "ADDRESS", "start": 133, "end": 145}, {"text": "bipolar disorder", "label": "HEALTH_CONDITION", "start": 63, "end": 79}, {"text": "amlodipine", "label": "MEDICATION", "start": 111, "end": 121}]}
+{"text": "Call Carlos Liu at +1-681-631-8245 to schedule the appointment.", "entities": [{"text": "+1-681-631-8245", "label": "PHONE", "start": 19, "end": 34}, {"text": "Carlos Liu", "label": "FULLNAME", "start": 5, "end": 15}]}
+{"text": "My office number is 369-911-6039, extension 42.", "entities": [{"text": "369-911-6039", "label": "PHONE", "start": 20, "end": 32}]}
+{"text": "My birthday 03-07-2002 is coming up next month.", "entities": [{"text": "03-07-2002", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "My doctor says I have multiple sclerosis, which runs in my family.", "entities": [{"text": "multiple sclerosis", "label": "HEALTH_CONDITION", "start": 22, "end": 40}]}
+{"text": "Connect to the VPN using 84.1.47.188 as the gateway.", "entities": [{"text": "84.1.47.188", "label": "IP_ADDRESS", "start": 25, "end": 36}]}
+{"text": "Reach me on my cell: +1-787-331-8030.", "entities": [{"text": "+1-787-331-8030", "label": "PHONE", "start": 21, "end": 36}]}
+{"text": "My card number is 3223 2213 8406 3828, expiration 12/27.", "entities": [{"text": "3223 2213 8406 3828", "label": "CREDIT_CARD", "start": 18, "end": 37}]}
+{"text": "I accidentally shared my SSN 825-20-6072 with someone I shouldn't have.", "entities": [{"text": "825-20-6072", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "The pharmacy number is +1-971-499-7865, they close at 8.", "entities": [{"text": "+1-971-499-7865", "label": "PHONE", "start": 23, "end": 38}]}
+{"text": "Please update my records: name Ahmed Chen, address 9929 Lincoln St, Shanghai, email ahmed.chen@gmail.com. My card 6584 6953 1889 4652 should be charged for the visit.", "entities": [{"text": "Ahmed Chen", "label": "FULLNAME", "start": 31, "end": 41}, {"text": "ahmed.chen@gmail.com", "label": "EMAIL", "start": 84, "end": 104}, {"text": "6584 6953 1889 4652", "label": "CREDIT_CARD", "start": 114, "end": 133}, {"text": "9929 Lincoln St", "label": "ADDRESS", "start": 51, "end": 66}]}
+{"text": "My home IP address is 140.111.217.27, can you whitelist it?", "entities": [{"text": "140.111.217.27", "label": "IP_ADDRESS", "start": 22, "end": 36}]}
+{"text": "I registered with raj_chen57@icloud.com but haven't received the confirmation.", "entities": [{"text": "raj_chen57@icloud.com", "label": "EMAIL", "start": 18, "end": 39}]}
+{"text": "The invoice should be sent to linda_nakamura99@gmail.com for processing.", "entities": [{"text": "linda_nakamura99@gmail.com", "label": "EMAIL", "start": 30, "end": 56}]}
+{"text": "You can reach me at raj.mueller@outlook.com for further details.", "entities": [{"text": "raj.mueller@outlook.com", "label": "EMAIL", "start": 20, "end": 43}]}
+{"text": "My office number is 424-751-4115, extension 42.", "entities": [{"text": "424-751-4115", "label": "PHONE", "start": 20, "end": 32}]}
+{"text": "My office number is +1-316-941-2070, extension 42.", "entities": [{"text": "+1-316-941-2070", "label": "PHONE", "start": 20, "end": 35}]}
+{"text": "The form requires SSN: 723-77-7934 for verification.", "entities": [{"text": "723-77-7934", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "I've been managing rheumatoid arthritis with albuterol for three years.", "entities": [{"text": "rheumatoid arthritis", "label": "HEALTH_CONDITION", "start": 19, "end": 39}, {"text": "albuterol", "label": "MEDICATION", "start": 45, "end": 54}]}
+{"text": "Call Ahmed Lee at (820) 710-4697 to schedule the appointment.", "entities": [{"text": "(820) 710-4697", "label": "PHONE", "start": 18, "end": 32}, {"text": "Ahmed Lee", "label": "FULLNAME", "start": 5, "end": 14}]}
+{"text": "I need to cancel card ending in 5653 2292 5105 4216.", "entities": [{"text": "5653 2292 5105 4216", "label": "CREDIT_CARD", "start": 32, "end": 51}]}
+{"text": "Can you help me debug this JavaScript error?", "entities": []}
+{"text": "I noticed suspicious traffic from 20.47.206.132 in the logs.", "entities": [{"text": "20.47.206.132", "label": "IP_ADDRESS", "start": 34, "end": 47}]}
+{"text": "I've been managing Crohn's disease with atorvastatin for three years.", "entities": [{"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 19, "end": 34}, {"text": "atorvastatin", "label": "MEDICATION", "start": 40, "end": 52}]}
+{"text": "How do I optimize a slow SQL query?", "entities": []}
+{"text": "What is the capital of France?", "entities": []}
+{"text": "Hi, I'm Ahmed Rodriguez. My email is ahmedrodriguez@protonmail.com and my phone is 517-455-8891. I was recently diagnosed with lupus.", "entities": [{"text": "Ahmed Rodriguez", "label": "FULLNAME", "start": 8, "end": 23}, {"text": "ahmedrodriguez@protonmail.com", "label": "EMAIL", "start": 37, "end": 66}, {"text": "517-455-8891", "label": "PHONE", "start": 83, "end": 95}, {"text": "lupus", "label": "HEALTH_CONDITION", "start": 127, "end": 132}]}
+{"text": "Call Yuki Brown at 571-201-7018 to schedule the appointment.", "entities": [{"text": "571-201-7018", "label": "PHONE", "start": 19, "end": 31}, {"text": "Yuki Brown", "label": "FULLNAME", "start": 5, "end": 15}]}
+{"text": "DOB: 03/03/1986, please use this for the registration.", "entities": [{"text": "03/03/1986", "label": "DATE_OF_BIRTH", "start": 5, "end": 15}]}
+{"text": "How do I optimize a slow SQL query?", "entities": []}
+{"text": "Please charge 9476-6644-3102-3981 for the subscription renewal.", "entities": [{"text": "9476-6644-3102-3981", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "The invoice should be sent to thomasanderson92@yahoo.com for processing.", "entities": [{"text": "thomasanderson92@yahoo.com", "label": "EMAIL", "start": 30, "end": 56}]}
+{"text": "I moved from 9698 Lake Dr to a new place in Mumbai.", "entities": [{"text": "9698 Lake Dr", "label": "ADDRESS", "start": 13, "end": 25}]}
+{"text": "I registered with karensuzuki1@outlook.com but haven't received the confirmation.", "entities": [{"text": "karensuzuki1@outlook.com", "label": "EMAIL", "start": 18, "end": 42}]}
+{"text": "My alternate email linda.hassan60@company.com might be more reliable.", "entities": [{"text": "linda.hassan60@company.com", "label": "EMAIL", "start": 19, "end": 45}]}
+{"text": "Connect to the VPN using 20.67.115.133 as the gateway.", "entities": [{"text": "20.67.115.133", "label": "IP_ADDRESS", "start": 25, "end": 38}]}
+{"text": "My office number is +1-547-459-1100, extension 42.", "entities": [{"text": "+1-547-459-1100", "label": "PHONE", "start": 20, "end": 35}]}
+{"text": "Please charge 6438 5476 3039 7029 for the subscription renewal.", "entities": [{"text": "6438 5476 3039 7029", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "What is the time complexity of merge sort?", "entities": []}
+{"text": "You can reach me at christopher_hernandez70@protonmail.com for further details.", "entities": [{"text": "christopher_hernandez70@protonmail.com", "label": "EMAIL", "start": 20, "end": 58}]}
+{"text": "I live at 6483 Elm Blvd, Shanghai.", "entities": [{"text": "6483 Elm Blvd", "label": "ADDRESS", "start": 10, "end": 23}]}
+{"text": "I need to cancel card ending in 7655-6952-9406-3621.", "entities": [{"text": "7655-6952-9406-3621", "label": "CREDIT_CARD", "start": 32, "end": 51}]}
+{"text": "My SSN 362-37-3449 was compromised in the data breach.", "entities": [{"text": "362-37-3449", "label": "SSN", "start": 7, "end": 18}]}
+{"text": "How do I set up a CI/CD pipeline with GitHub Actions?", "entities": []}
+{"text": "Connect to the VPN using 181.48.0.55 as the gateway.", "entities": [{"text": "181.48.0.55", "label": "IP_ADDRESS", "start": 25, "end": 36}]}
+{"text": "Forward my mail to 8956 Elm Blvd, Mumbai 28343.", "entities": [{"text": "8956 Elm Blvd", "label": "ADDRESS", "start": 19, "end": 32}]}
+{"text": "I found an unauthorized charge on 6364 6123 4110 3610.", "entities": [{"text": "6364 6123 4110 3610", "label": "CREDIT_CARD", "start": 34, "end": 53}]}
+{"text": "Please verify identity using SSN 824-66-8199.", "entities": [{"text": "824-66-8199", "label": "SSN", "start": 33, "end": 44}]}
+{"text": "My alternate email jeankumar@icloud.com might be more reliable.", "entities": [{"text": "jeankumar@icloud.com", "label": "EMAIL", "start": 19, "end": 39}]}
+{"text": "I need to cancel card ending in 6325 8837 9609 7173.", "entities": [{"text": "6325 8837 9609 7173", "label": "CREDIT_CARD", "start": 32, "end": 51}]}
+{"text": "My SSN 667-15-8368 was compromised in the data breach.", "entities": [{"text": "667-15-8368", "label": "SSN", "start": 7, "end": 18}]}
+{"text": "Please update my records: name Jennifer Liu, address 4733 Main St, Shanghai, email jennifer.liu28@outlook.com. My card 4937 4994 1653 6258 should be charged for the visit.", "entities": [{"text": "Jennifer Liu", "label": "FULLNAME", "start": 31, "end": 43}, {"text": "jennifer.liu28@outlook.com", "label": "EMAIL", "start": 83, "end": 109}, {"text": "4937 4994 1653 6258", "label": "CREDIT_CARD", "start": 119, "end": 138}, {"text": "4733 Main St", "label": "ADDRESS", "start": 53, "end": 65}]}
+{"text": "I noticed suspicious traffic from 27.160.188.226 in the logs.", "entities": [{"text": "27.160.188.226", "label": "IP_ADDRESS", "start": 34, "end": 48}]}
+{"text": "My office number is (280) 505-6083, extension 42.", "entities": [{"text": "(280) 505-6083", "label": "PHONE", "start": 20, "end": 34}]}
+{"text": "Please send the report to joseph.smith@yahoo.com by end of day.", "entities": [{"text": "joseph.smith@yahoo.com", "label": "EMAIL", "start": 26, "end": 48}]}
+{"text": "I've been managing multiple sclerosis with metoprolol for three years.", "entities": [{"text": "multiple sclerosis", "label": "HEALTH_CONDITION", "start": 19, "end": 37}, {"text": "metoprolol", "label": "MEDICATION", "start": 43, "end": 53}]}
+{"text": "Contact Michael Garcia at michael_garcia13@company.com regarding the project update.", "entities": [{"text": "michael_garcia13@company.com", "label": "EMAIL", "start": 26, "end": 54}, {"text": "Michael Garcia", "label": "FULLNAME", "start": 8, "end": 22}]}
+{"text": "I tried calling +1-657-651-8935 but got no answer.", "entities": [{"text": "+1-657-651-8935", "label": "PHONE", "start": 16, "end": 31}]}
+{"text": "I need to file an insurance claim. Name: Priya Moore, SSN: 470-23-3535, DOB: 10-12-1989, Condition: glaucoma. Phone: (207) 484-4365.", "entities": [{"text": "Priya Moore", "label": "FULLNAME", "start": 41, "end": 52}, {"text": "(207) 484-4365", "label": "PHONE", "start": 117, "end": 131}, {"text": "470-23-3535", "label": "SSN", "start": 59, "end": 70}, {"text": "10-12-1989", "label": "DATE_OF_BIRTH", "start": 77, "end": 87}, {"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 100, "end": 108}]}
+{"text": "Can you review my essay on climate change?", "entities": []}
+{"text": "Card 8204 7334 6554 4060 was used for the online purchase yesterday.", "entities": [{"text": "8204 7334 6554 4060", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "I need to update my SSN on file, it's 118-56-6060.", "entities": [{"text": "118-56-6060", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "How do I configure a Docker container for a Node.js app?", "entities": []}
+{"text": "My alternate email robert.wang@outlook.com might be more reliable.", "entities": [{"text": "robert.wang@outlook.com", "label": "EMAIL", "start": 19, "end": 42}]}
+{"text": "I was born on 11-22-1977 in New York.", "entities": [{"text": "11-22-1977", "label": "DATE_OF_BIRTH", "start": 14, "end": 24}]}
+{"text": "I accidentally shared my SSN 457-13-7797 with someone I shouldn't have.", "entities": [{"text": "457-13-7797", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "Dear Dr. Smith, I'm Mary Tanaka (marytanaka@icloud.com). My anxiety disorder has been getting worse despite atorvastatin. I live at 7865 Maple Dr, Tokyo. You can reach me at (974) 863-1745.", "entities": [{"text": "Mary Tanaka", "label": "FULLNAME", "start": 20, "end": 31}, {"text": "marytanaka@icloud.com", "label": "EMAIL", "start": 33, "end": 54}, {"text": "(974) 863-1745", "label": "PHONE", "start": 174, "end": 188}, {"text": "7865 Maple Dr", "label": "ADDRESS", "start": 132, "end": 145}, {"text": "anxiety disorder", "label": "HEALTH_CONDITION", "start": 60, "end": 76}, {"text": "atorvastatin", "label": "MEDICATION", "start": 108, "end": 120}]}
+{"text": "I recently tested positive for type 2 diabetes and my doctor prescribed atorvastatin.", "entities": [{"text": "type 2 diabetes", "label": "HEALTH_CONDITION", "start": 31, "end": 46}, {"text": "atorvastatin", "label": "MEDICATION", "start": 72, "end": 84}]}
+{"text": "Living with Crohn's disease has been difficult, especially since starting gabapentin.", "entities": [{"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 12, "end": 27}, {"text": "gabapentin", "label": "MEDICATION", "start": 74, "end": 84}]}
+{"text": "I've been managing hepatitis B with lisinopril for three years.", "entities": [{"text": "hepatitis B", "label": "HEALTH_CONDITION", "start": 19, "end": 30}, {"text": "lisinopril", "label": "MEDICATION", "start": 36, "end": 46}]}
+{"text": "The symptoms of glaucoma started showing after I turned 39.", "entities": [{"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 16, "end": 24}]}
+{"text": "I moved from 7261 Cedar Ln to a new place in Chicago.", "entities": [{"text": "7261 Cedar Ln", "label": "ADDRESS", "start": 13, "end": 26}]}
+{"text": "Please charge 1744-5336-4453-7825 for the subscription renewal.", "entities": [{"text": "1744-5336-4453-7825", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "Reach me on my cell: +1-310-692-1420.", "entities": [{"text": "+1-310-692-1420", "label": "PHONE", "start": 21, "end": 36}]}
+{"text": "I found an unauthorized charge on 5961-9740-2530-9234.", "entities": [{"text": "5961-9740-2530-9234", "label": "CREDIT_CARD", "start": 34, "end": 53}]}
+{"text": "Please ship the package to 894 River Rd, New York.", "entities": [{"text": "894 River Rd", "label": "ADDRESS", "start": 27, "end": 39}]}
+{"text": "DOB: 1979-06-13, please use this for the registration.", "entities": [{"text": "1979-06-13", "label": "DATE_OF_BIRTH", "start": 5, "end": 15}]}
+{"text": "Reach me on my cell: +1-392-630-6927.", "entities": [{"text": "+1-392-630-6927", "label": "PHONE", "start": 21, "end": 36}]}
+{"text": "I was born on 07/04/1950 in Berlin.", "entities": [{"text": "07/04/1950", "label": "DATE_OF_BIRTH", "start": 14, "end": 24}]}
+{"text": "My social security number is 529-91-8489, registered in California.", "entities": [{"text": "529-91-8489", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "The property at 8725 Pine Rd, Shanghai was recently appraised.", "entities": [{"text": "8725 Pine Rd", "label": "ADDRESS", "start": 16, "end": 28}]}
+{"text": "My contact email is karen.miller@gmail.com, feel free to write anytime.", "entities": [{"text": "karen.miller@gmail.com", "label": "EMAIL", "start": 20, "end": 42}]}
+{"text": "Hi, I'm Sophie Martin. My email is sophiemartin@company.com and my phone is (649) 110-4304. I was recently diagnosed with breast cancer.", "entities": [{"text": "Sophie Martin", "label": "FULLNAME", "start": 8, "end": 21}, {"text": "sophiemartin@company.com", "label": "EMAIL", "start": 35, "end": 59}, {"text": "(649) 110-4304", "label": "PHONE", "start": 76, "end": 90}, {"text": "breast cancer", "label": "HEALTH_CONDITION", "start": 122, "end": 135}]}
+{"text": "My birthday 10-02-2005 is coming up next month.", "entities": [{"text": "10-02-2005", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "The pharmacy number is 865-182-6383, they close at 8.", "entities": [{"text": "865-182-6383", "label": "PHONE", "start": 23, "end": 35}]}
+{"text": "My home address is 5415 Forest Ln in Mumbai.", "entities": [{"text": "5415 Forest Ln", "label": "ADDRESS", "start": 19, "end": 33}]}
+{"text": "I'm concerned about anxiety disorder, my mother also had it.", "entities": [{"text": "anxiety disorder", "label": "HEALTH_CONDITION", "start": 20, "end": 36}]}
+{"text": "Please update my records: name Jessica Jackson, address 1020 Cedar Ln, Tokyo, email jessicajackson@company.com. My card 6761 3328 4084 9064 should be charged for the visit.", "entities": [{"text": "Jessica Jackson", "label": "FULLNAME", "start": 31, "end": 46}, {"text": "jessicajackson@company.com", "label": "EMAIL", "start": 84, "end": 110}, {"text": "6761 3328 4084 9064", "label": "CREDIT_CARD", "start": 120, "end": 139}, {"text": "1020 Cedar Ln", "label": "ADDRESS", "start": 56, "end": 69}]}
+{"text": "The emergency contact is +1-482-294-3001, please save it.", "entities": [{"text": "+1-482-294-3001", "label": "PHONE", "start": 25, "end": 40}]}
+{"text": "Please update my records: name Soo-jin Brown, address 4611 Washington Ave, Mumbai, email soo-jin.brown@company.com. My card 8767-3167-3837-1138 should be charged for the visit.", "entities": [{"text": "Soo-jin Brown", "label": "FULLNAME", "start": 31, "end": 44}, {"text": "soo-jin.brown@company.com", "label": "EMAIL", "start": 89, "end": 114}, {"text": "8767-3167-3837-1138", "label": "CREDIT_CARD", "start": 124, "end": 143}, {"text": "4611 Washington Ave", "label": "ADDRESS", "start": 54, "end": 73}]}
+{"text": "My birthday 09-06-1973 is coming up next month.", "entities": [{"text": "09-06-1973", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "I accidentally shared my SSN 444-89-3147 with someone I shouldn't have.", "entities": [{"text": "444-89-3147", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "My card number is 8311-4515-5678-9047, expiration 12/27.", "entities": [{"text": "8311-4515-5678-9047", "label": "CREDIT_CARD", "start": 18, "end": 37}]}
+{"text": "My contact email is raj_hernandez1@protonmail.com, feel free to write anytime.", "entities": [{"text": "raj_hernandez1@protonmail.com", "label": "EMAIL", "start": 20, "end": 49}]}
+{"text": "The invoice should be sent to sarahmartin27@yahoo.com for processing.", "entities": [{"text": "sarahmartin27@yahoo.com", "label": "EMAIL", "start": 30, "end": 53}]}
+{"text": "I registered with mingchen@yahoo.com but haven't received the confirmation.", "entities": [{"text": "mingchen@yahoo.com", "label": "EMAIL", "start": 18, "end": 36}]}
+{"text": "My home IP address is 102.111.219.212, can you whitelist it?", "entities": [{"text": "102.111.219.212", "label": "IP_ADDRESS", "start": 22, "end": 37}]}
+{"text": "I need to file an insurance claim. Name: William Brown, SSN: 502-83-9043, DOB: 2002-02-10, Condition: epilepsy. Phone: +1-619-813-9849.", "entities": [{"text": "William Brown", "label": "FULLNAME", "start": 41, "end": 54}, {"text": "+1-619-813-9849", "label": "PHONE", "start": 119, "end": 134}, {"text": "502-83-9043", "label": "SSN", "start": 61, "end": 72}, {"text": "2002-02-10", "label": "DATE_OF_BIRTH", "start": 79, "end": 89}, {"text": "epilepsy", "label": "HEALTH_CONDITION", "start": 102, "end": 110}]}
+{"text": "I'm concerned about asthma, my mother also had it.", "entities": [{"text": "asthma", "label": "HEALTH_CONDITION", "start": 20, "end": 26}]}
+{"text": "Please charge 8710-5681-9793-1133 for the subscription renewal.", "entities": [{"text": "8710-5681-9793-1133", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "I'm concerned about anxiety disorder, my mother also had it.", "entities": [{"text": "anxiety disorder", "label": "HEALTH_CONDITION", "start": 20, "end": 36}]}
+{"text": "Reach me on my cell: 839-748-9984.", "entities": [{"text": "839-748-9984", "label": "PHONE", "start": 21, "end": 33}]}
+{"text": "Contact Soo-jin Jackson at soo-jinjackson@icloud.com regarding the project update.", "entities": [{"text": "soo-jinjackson@icloud.com", "label": "EMAIL", "start": 27, "end": 52}, {"text": "Soo-jin Jackson", "label": "FULLNAME", "start": 8, "end": 23}]}
+{"text": "DOB: 12/15/1995, please use this for the registration.", "entities": [{"text": "12/15/1995", "label": "DATE_OF_BIRTH", "start": 5, "end": 15}]}
+{"text": "I moved from 5986 Pine Rd to a new place in Berlin.", "entities": [{"text": "5986 Pine Rd", "label": "ADDRESS", "start": 13, "end": 25}]}
+{"text": "My birthday 1958-07-20 is coming up next month.", "entities": [{"text": "1958-07-20", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "Call Yuki Jones at 745-820-4770 to schedule the appointment.", "entities": [{"text": "745-820-4770", "label": "PHONE", "start": 19, "end": 31}, {"text": "Yuki Jones", "label": "FULLNAME", "start": 5, "end": 15}]}
+{"text": "You can reach me at priya_thomas76@company.com for further details.", "entities": [{"text": "priya_thomas76@company.com", "label": "EMAIL", "start": 20, "end": 46}]}
+{"text": "Reach me on my cell: 520-689-8033.", "entities": [{"text": "520-689-8033", "label": "PHONE", "start": 21, "end": 33}]}
+{"text": "Contact Jean Silva at jeansilva@outlook.com regarding the project update.", "entities": [{"text": "jeansilva@outlook.com", "label": "EMAIL", "start": 22, "end": 43}, {"text": "Jean Silva", "label": "FULLNAME", "start": 8, "end": 18}]}
+{"text": "My home address is 9983 Hill St in Paris.", "entities": [{"text": "9983 Hill St", "label": "ADDRESS", "start": 19, "end": 31}]}
+{"text": "My alternate email christopher.garcia13@outlook.com might be more reliable.", "entities": [{"text": "christopher.garcia13@outlook.com", "label": "EMAIL", "start": 19, "end": 51}]}
+{"text": "What are the pros and cons of microservices architecture?", "entities": []}
+{"text": "Reach me on my cell: 562-994-7929.", "entities": [{"text": "562-994-7929", "label": "PHONE", "start": 21, "end": 33}]}
+{"text": "You can reach me at soo-jintanaka60@protonmail.com for further details.", "entities": [{"text": "soo-jintanaka60@protonmail.com", "label": "EMAIL", "start": 20, "end": 50}]}
+{"text": "I need to file an insurance claim. Name: Priya Hernandez, SSN: 401-12-6221, DOB: 07/06/1996, Condition: coronary artery disease. Phone: +1-759-484-2661.", "entities": [{"text": "Priya Hernandez", "label": "FULLNAME", "start": 41, "end": 56}, {"text": "+1-759-484-2661", "label": "PHONE", "start": 136, "end": 151}, {"text": "401-12-6221", "label": "SSN", "start": 63, "end": 74}, {"text": "07/06/1996", "label": "DATE_OF_BIRTH", "start": 81, "end": 91}, {"text": "coronary artery disease", "label": "HEALTH_CONDITION", "start": 104, "end": 127}]}
+{"text": "How do I set up a CI/CD pipeline with GitHub Actions?", "entities": []}
+{"text": "Card 8179-1570-3068-2101 was used for the online purchase yesterday.", "entities": [{"text": "8179-1570-3068-2101", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "I found an unauthorized charge on 8371-7077-7095-8273.", "entities": [{"text": "8371-7077-7095-8273", "label": "CREDIT_CARD", "start": 34, "end": 53}]}
+{"text": "DOB: 1978-08-04, please use this for the registration.", "entities": [{"text": "1978-08-04", "label": "DATE_OF_BIRTH", "start": 5, "end": 15}]}
+{"text": "My phone number 326-565-7038 has changed recently.", "entities": [{"text": "326-565-7038", "label": "PHONE", "start": 16, "end": 28}]}
+{"text": "Please ship the package to 3891 Oak Ave, Phoenix.", "entities": [{"text": "3891 Oak Ave", "label": "ADDRESS", "start": 27, "end": 39}]}
+{"text": "My social security number is 828-76-3042, registered in New York.", "entities": [{"text": "828-76-3042", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "Account holder: Jean Jackson, email: jean.jackson@yahoo.com, IP: 147.75.28.43. Last login from 2739 Maple Dr, Los Angeles. Card on file: 4452-3641-7732-1367.", "entities": [{"text": "Jean Jackson", "label": "FULLNAME", "start": 16, "end": 28}, {"text": "jean.jackson@yahoo.com", "label": "EMAIL", "start": 37, "end": 59}, {"text": "4452-3641-7732-1367", "label": "CREDIT_CARD", "start": 137, "end": 156}, {"text": "2739 Maple Dr", "label": "ADDRESS", "start": 95, "end": 108}, {"text": "147.75.28.43", "label": "IP_ADDRESS", "start": 65, "end": 77}]}
+{"text": "Card 5890-4684-5876-5735 was used for the online purchase yesterday.", "entities": [{"text": "5890-4684-5876-5735", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "I recently tested positive for rheumatoid arthritis and my doctor prescribed metformin.", "entities": [{"text": "rheumatoid arthritis", "label": "HEALTH_CONDITION", "start": 31, "end": 51}, {"text": "metformin", "label": "MEDICATION", "start": 77, "end": 86}]}
+{"text": "My phone number +1-437-572-5161 has changed recently.", "entities": [{"text": "+1-437-572-5161", "label": "PHONE", "start": 16, "end": 31}]}
+{"text": "The symptoms of depression started showing after I turned 48.", "entities": [{"text": "depression", "label": "HEALTH_CONDITION", "start": 16, "end": 26}]}
+{"text": "I noticed suspicious traffic from 24.184.128.22 in the logs.", "entities": [{"text": "24.184.128.22", "label": "IP_ADDRESS", "start": 34, "end": 47}]}
+{"text": "Card 1599-4131-5687-6848 was used for the online purchase yesterday.", "entities": [{"text": "1599-4131-5687-6848", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "Please update my records: name Richard Santos, address 7245 Pine Rd, Shanghai, email richard_santos@icloud.com. My card 3496-6971-6182-8017 should be charged for the visit.", "entities": [{"text": "Richard Santos", "label": "FULLNAME", "start": 31, "end": 45}, {"text": "richard_santos@icloud.com", "label": "EMAIL", "start": 85, "end": 110}, {"text": "3496-6971-6182-8017", "label": "CREDIT_CARD", "start": 120, "end": 139}, {"text": "7245 Pine Rd", "label": "ADDRESS", "start": 55, "end": 67}]}
+{"text": "My SSN 750-59-7116 was compromised in the data breach.", "entities": [{"text": "750-59-7116", "label": "SSN", "start": 7, "end": 18}]}
+{"text": "My social security number is 920-87-3267, registered in New York.", "entities": [{"text": "920-87-3267", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "I need to update my SSN on file, it's 186-74-3827.", "entities": [{"text": "186-74-3827", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "Forward my mail to 6313 Washington Ave, Seoul 17355.", "entities": [{"text": "6313 Washington Ave", "label": "ADDRESS", "start": 19, "end": 38}]}
+{"text": "Account holder: Richard Taylor, email: richardtaylor31@yahoo.com, IP: 196.143.203.57. Last login from 4601 Lincoln St, London. Card on file: 1108 9871 1692 8901.", "entities": [{"text": "Richard Taylor", "label": "FULLNAME", "start": 16, "end": 30}, {"text": "richardtaylor31@yahoo.com", "label": "EMAIL", "start": 39, "end": 64}, {"text": "1108 9871 1692 8901", "label": "CREDIT_CARD", "start": 141, "end": 160}, {"text": "4601 Lincoln St", "label": "ADDRESS", "start": 102, "end": 117}, {"text": "196.143.203.57", "label": "IP_ADDRESS", "start": 70, "end": 84}]}
+{"text": "Please verify identity using SSN 258-19-5846.", "entities": [{"text": "258-19-5846", "label": "SSN", "start": 33, "end": 44}]}
+{"text": "My card number is 7981 3730 8272 6759, expiration 12/27.", "entities": [{"text": "7981 3730 8272 6759", "label": "CREDIT_CARD", "start": 18, "end": 37}]}
+{"text": "I was diagnosed with chronic kidney disease last year and take omeprazole daily.", "entities": [{"text": "chronic kidney disease", "label": "HEALTH_CONDITION", "start": 21, "end": 43}, {"text": "omeprazole", "label": "MEDICATION", "start": 63, "end": 73}]}
+{"text": "Please charge 4968-1517-2800-4125 for the subscription renewal.", "entities": [{"text": "4968-1517-2800-4125", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "You can call me at 624-517-6421 anytime after 5pm.", "entities": [{"text": "624-517-6421", "label": "PHONE", "start": 19, "end": 31}]}
+{"text": "Please ship the package to 6879 Washington Ave, Chicago.", "entities": [{"text": "6879 Washington Ave", "label": "ADDRESS", "start": 27, "end": 46}]}
+{"text": "My social security number is 841-94-3463, registered in New York.", "entities": [{"text": "841-94-3463", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "My card number is 8648-9171-6055-9148, expiration 12/27.", "entities": [{"text": "8648-9171-6055-9148", "label": "CREDIT_CARD", "start": 18, "end": 37}]}
+{"text": "My SSN 956-73-9782 was compromised in the data breach.", "entities": [{"text": "956-73-9782", "label": "SSN", "start": 7, "end": 18}]}
+{"text": "Dear Dr. Smith, I'm Thomas Patel (thomas_patel@protonmail.com). My HIV has been getting worse despite sertraline. I live at 9259 River Rd, London. You can reach me at 902-647-8794.", "entities": [{"text": "Thomas Patel", "label": "FULLNAME", "start": 20, "end": 32}, {"text": "thomas_patel@protonmail.com", "label": "EMAIL", "start": 34, "end": 61}, {"text": "902-647-8794", "label": "PHONE", "start": 167, "end": 179}, {"text": "9259 River Rd", "label": "ADDRESS", "start": 124, "end": 137}, {"text": "HIV", "label": "HEALTH_CONDITION", "start": 67, "end": 70}, {"text": "sertraline", "label": "MEDICATION", "start": 102, "end": 112}]}
+{"text": "My phone number (449) 868-8613 has changed recently.", "entities": [{"text": "(449) 868-8613", "label": "PHONE", "start": 16, "end": 30}]}
+{"text": "You can call me at (484) 870-7906 anytime after 5pm.", "entities": [{"text": "(484) 870-7906", "label": "PHONE", "start": 19, "end": 33}]}
+{"text": "Explain the concept of dependency injection in software engineering.", "entities": []}
+{"text": "The form requires SSN: 144-35-1686 for verification.", "entities": [{"text": "144-35-1686", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "The symptoms of Crohn's disease started showing after I turned 59.", "entities": [{"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 16, "end": 31}]}
+{"text": "My birthday 1976-11-16 is coming up next month.", "entities": [{"text": "1976-11-16", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "Card 9482 7340 2929 5288 was used for the online purchase yesterday.", "entities": [{"text": "9482 7340 2929 5288", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "I recently tested positive for glaucoma and my doctor prescribed gabapentin.", "entities": [{"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 31, "end": 39}, {"text": "gabapentin", "label": "MEDICATION", "start": 65, "end": 75}]}
+{"text": "I need to update my SSN on file, it's 257-30-3962.", "entities": [{"text": "257-30-3962", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "I'm concerned about hepatitis B, my mother also had it.", "entities": [{"text": "hepatitis B", "label": "HEALTH_CONDITION", "start": 20, "end": 31}]}
+{"text": "Living with glaucoma has been difficult, especially since starting metformin.", "entities": [{"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 12, "end": 20}, {"text": "metformin", "label": "MEDICATION", "start": 67, "end": 76}]}
+{"text": "The server at 3.4.175.210 seems to be down.", "entities": [{"text": "3.4.175.210", "label": "IP_ADDRESS", "start": 14, "end": 25}]}
+{"text": "Connect to the VPN using 69.48.69.247 as the gateway.", "entities": [{"text": "69.48.69.247", "label": "IP_ADDRESS", "start": 25, "end": 37}]}
+{"text": "I moved from 1394 Elm Blvd to a new place in Mumbai.", "entities": [{"text": "1394 Elm Blvd", "label": "ADDRESS", "start": 13, "end": 26}]}
+{"text": "My date of birth is 01-16-1956.", "entities": [{"text": "01-16-1956", "label": "DATE_OF_BIRTH", "start": 20, "end": 30}]}
+{"text": "My home address is 185 Pine Rd in Moscow.", "entities": [{"text": "185 Pine Rd", "label": "ADDRESS", "start": 19, "end": 30}]}
+{"text": "Forward my mail to 4084 Hill St, Tokyo 49318.", "entities": [{"text": "4084 Hill St", "label": "ADDRESS", "start": 19, "end": 31}]}
+{"text": "DOB: 06/15/2000, please use this for the registration.", "entities": [{"text": "06/15/2000", "label": "DATE_OF_BIRTH", "start": 5, "end": 15}]}
+{"text": "Connect to the VPN using 162.137.212.97 as the gateway.", "entities": [{"text": "162.137.212.97", "label": "IP_ADDRESS", "start": 25, "end": 39}]}
+{"text": "Living with lupus has been difficult, especially since starting lisinopril.", "entities": [{"text": "lupus", "label": "HEALTH_CONDITION", "start": 12, "end": 17}, {"text": "lisinopril", "label": "MEDICATION", "start": 64, "end": 74}]}
+{"text": "The symptoms of lupus started showing after I turned 66.", "entities": [{"text": "lupus", "label": "HEALTH_CONDITION", "start": 16, "end": 21}]}
+{"text": "Reach me on my cell: 234-693-6977.", "entities": [{"text": "234-693-6977", "label": "PHONE", "start": 21, "end": 33}]}
+{"text": "I need to file an insurance claim. Name: Ming Taylor, SSN: 237-48-8259, DOB: 08-07-2002, Condition: epilepsy. Phone: +1-581-120-6535.", "entities": [{"text": "Ming Taylor", "label": "FULLNAME", "start": 41, "end": 52}, {"text": "+1-581-120-6535", "label": "PHONE", "start": 117, "end": 132}, {"text": "237-48-8259", "label": "SSN", "start": 59, "end": 70}, {"text": "08-07-2002", "label": "DATE_OF_BIRTH", "start": 77, "end": 87}, {"text": "epilepsy", "label": "HEALTH_CONDITION", "start": 100, "end": 108}]}
+{"text": "I was born on 1964-01-09 in Sydney.", "entities": [{"text": "1964-01-09", "label": "DATE_OF_BIRTH", "start": 14, "end": 24}]}
+{"text": "The 146.179.143.153 address was flagged for unusual activity.", "entities": [{"text": "146.179.143.153", "label": "IP_ADDRESS", "start": 4, "end": 19}]}
+{"text": "My home IP address is 36.195.68.165, can you whitelist it?", "entities": [{"text": "36.195.68.165", "label": "IP_ADDRESS", "start": 22, "end": 35}]}
+{"text": "Please update my records: name Jean Garcia, address 9243 Oak Ave, Tokyo, email jean.garcia@icloud.com. My card 1389-8523-6434-1620 should be charged for the visit.", "entities": [{"text": "Jean Garcia", "label": "FULLNAME", "start": 31, "end": 42}, {"text": "jean.garcia@icloud.com", "label": "EMAIL", "start": 79, "end": 101}, {"text": "1389-8523-6434-1620", "label": "CREDIT_CARD", "start": 111, "end": 130}, {"text": "9243 Oak Ave", "label": "ADDRESS", "start": 52, "end": 64}]}
+{"text": "Can you review my essay on climate change?", "entities": []}
+{"text": "The emergency contact is +1-329-614-6439, please save it.", "entities": [{"text": "+1-329-614-6439", "label": "PHONE", "start": 25, "end": 40}]}
+{"text": "I moved from 2393 Hill St to a new place in Seoul.", "entities": [{"text": "2393 Hill St", "label": "ADDRESS", "start": 13, "end": 25}]}
+{"text": "You can reach me at williamali91@protonmail.com for further details.", "entities": [{"text": "williamali91@protonmail.com", "label": "EMAIL", "start": 20, "end": 47}]}
+{"text": "I noticed suspicious traffic from 87.66.248.202 in the logs.", "entities": [{"text": "87.66.248.202", "label": "IP_ADDRESS", "start": 34, "end": 47}]}
+{"text": "I need to cancel card ending in 2584 7453 7114 6555.", "entities": [{"text": "2584 7453 7114 6555", "label": "CREDIT_CARD", "start": 32, "end": 51}]}
+{"text": "You can call me at 726-944-1018 anytime after 5pm.", "entities": [{"text": "726-944-1018", "label": "PHONE", "start": 19, "end": 31}]}
+{"text": "Please send the report to patriciabrown@gmail.com by end of day.", "entities": [{"text": "patriciabrown@gmail.com", "label": "EMAIL", "start": 26, "end": 49}]}
+{"text": "Call Michael Taylor at (532) 275-8538 to schedule the appointment.", "entities": [{"text": "(532) 275-8538", "label": "PHONE", "start": 23, "end": 37}, {"text": "Michael Taylor", "label": "FULLNAME", "start": 5, "end": 19}]}
+{"text": "I need to file an insurance claim. Name: Raj Taylor, SSN: 990-31-2226, DOB: 1964-01-17, Condition: Crohn's disease. Phone: (211) 758-3571.", "entities": [{"text": "Raj Taylor", "label": "FULLNAME", "start": 41, "end": 51}, {"text": "(211) 758-3571", "label": "PHONE", "start": 123, "end": 137}, {"text": "990-31-2226", "label": "SSN", "start": 58, "end": 69}, {"text": "1964-01-17", "label": "DATE_OF_BIRTH", "start": 76, "end": 86}, {"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 99, "end": 114}]}
+{"text": "Account holder: Linda Lee, email: linda_lee61@icloud.com, IP: 207.211.116.142. Last login from 1684 Oak Ave, Shanghai. Card on file: 8619-5315-4706-5400.", "entities": [{"text": "Linda Lee", "label": "FULLNAME", "start": 16, "end": 25}, {"text": "linda_lee61@icloud.com", "label": "EMAIL", "start": 34, "end": 56}, {"text": "8619-5315-4706-5400", "label": "CREDIT_CARD", "start": 133, "end": 152}, {"text": "1684 Oak Ave", "label": "ADDRESS", "start": 95, "end": 107}, {"text": "207.211.116.142", "label": "IP_ADDRESS", "start": 62, "end": 77}]}
+{"text": "Contact Jean Miller at jeanmiller@yahoo.com regarding the project update.", "entities": [{"text": "jeanmiller@yahoo.com", "label": "EMAIL", "start": 23, "end": 43}, {"text": "Jean Miller", "label": "FULLNAME", "start": 8, "end": 19}]}
+{"text": "Card 5911 8780 1272 7035 was used for the online purchase yesterday.", "entities": [{"text": "5911 8780 1272 7035", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "Reach me on my cell: (983) 667-4394.", "entities": [{"text": "(983) 667-4394", "label": "PHONE", "start": 21, "end": 35}]}
+{"text": "Living with rheumatoid arthritis has been difficult, especially since starting gabapentin.", "entities": [{"text": "rheumatoid arthritis", "label": "HEALTH_CONDITION", "start": 12, "end": 32}, {"text": "gabapentin", "label": "MEDICATION", "start": 79, "end": 89}]}
+{"text": "My date of birth is 07-09-2002.", "entities": [{"text": "07-09-2002", "label": "DATE_OF_BIRTH", "start": 20, "end": 30}]}
+{"text": "My alternate email susan.nakamura93@yahoo.com might be more reliable.", "entities": [{"text": "susan.nakamura93@yahoo.com", "label": "EMAIL", "start": 19, "end": 45}]}
+{"text": "Forward my mail to 4737 Washington Ave, Moscow 79946.", "entities": [{"text": "4737 Washington Ave", "label": "ADDRESS", "start": 19, "end": 38}]}
+{"text": "I moved from 1568 Elm Blvd to a new place in Chicago.", "entities": [{"text": "1568 Elm Blvd", "label": "ADDRESS", "start": 13, "end": 26}]}
+{"text": "I accidentally shared my SSN 684-66-8564 with someone I shouldn't have.", "entities": [{"text": "684-66-8564", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "DOB: 1981-12-21, please use this for the registration.", "entities": [{"text": "1981-12-21", "label": "DATE_OF_BIRTH", "start": 5, "end": 15}]}
+{"text": "I need to update my SSN on file, it's 116-55-2106.", "entities": [{"text": "116-55-2106", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "Explain the difference between TCP and UDP protocols?", "entities": []}
+{"text": "I'm concerned about lupus, my mother also had it.", "entities": [{"text": "lupus", "label": "HEALTH_CONDITION", "start": 20, "end": 25}]}
+{"text": "The form requires SSN: 838-66-1715 for verification.", "entities": [{"text": "838-66-1715", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "I've been using priyahassan@gmail.com for over ten years now.", "entities": [{"text": "priyahassan@gmail.com", "label": "EMAIL", "start": 16, "end": 37}]}
+{"text": "I've been managing hypertension with atorvastatin for three years.", "entities": [{"text": "hypertension", "label": "HEALTH_CONDITION", "start": 19, "end": 31}, {"text": "atorvastatin", "label": "MEDICATION", "start": 37, "end": 49}]}
+{"text": "My home address is 2877 Maple Dr in Berlin.", "entities": [{"text": "2877 Maple Dr", "label": "ADDRESS", "start": 19, "end": 32}]}
+{"text": "The payment was declined on card 4292-3275-4878-9094.", "entities": [{"text": "4292-3275-4878-9094", "label": "CREDIT_CARD", "start": 33, "end": 52}]}
+{"text": "Account holder: Yuki Martin, email: yukimartin67@icloud.com, IP: 118.68.255.2. Last login from 9747 Oak Ave, Moscow. Card on file: 8488 4122 6536 2765.", "entities": [{"text": "Yuki Martin", "label": "FULLNAME", "start": 16, "end": 27}, {"text": "yukimartin67@icloud.com", "label": "EMAIL", "start": 36, "end": 59}, {"text": "8488 4122 6536 2765", "label": "CREDIT_CARD", "start": 131, "end": 150}, {"text": "9747 Oak Ave", "label": "ADDRESS", "start": 95, "end": 107}, {"text": "118.68.255.2", "label": "IP_ADDRESS", "start": 65, "end": 77}]}
+{"text": "My birthday 1978-07-03 is coming up next month.", "entities": [{"text": "1978-07-03", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "I need to cancel card ending in 7653-5873-8430-2195.", "entities": [{"text": "7653-5873-8430-2195", "label": "CREDIT_CARD", "start": 32, "end": 51}]}
+{"text": "I'm concerned about Crohn's disease, my mother also had it.", "entities": [{"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 20, "end": 35}]}
+{"text": "Call Jennifer Williams at (916) 512-5460 to schedule the appointment.", "entities": [{"text": "(916) 512-5460", "label": "PHONE", "start": 26, "end": 40}, {"text": "Jennifer Williams", "label": "FULLNAME", "start": 5, "end": 22}]}
+{"text": "Please send the report to thomaswilliams@hotmail.com by end of day.", "entities": [{"text": "thomaswilliams@hotmail.com", "label": "EMAIL", "start": 26, "end": 52}]}
+{"text": "My alternate email patricia_hernandez1@outlook.com might be more reliable.", "entities": [{"text": "patricia_hernandez1@outlook.com", "label": "EMAIL", "start": 19, "end": 50}]}
+{"text": "Please ship the package to 4372 Jefferson Blvd, São Paulo.", "entities": [{"text": "4372 Jefferson Blvd", "label": "ADDRESS", "start": 27, "end": 46}]}
+{"text": "I'm concerned about coronary artery disease, my mother also had it.", "entities": [{"text": "coronary artery disease", "label": "HEALTH_CONDITION", "start": 20, "end": 43}]}
+{"text": "The pharmacy number is 710-833-5781, they close at 8.", "entities": [{"text": "710-833-5781", "label": "PHONE", "start": 23, "end": 35}]}
+{"text": "My SSN 416-70-4178 was compromised in the data breach.", "entities": [{"text": "416-70-4178", "label": "SSN", "start": 7, "end": 18}]}
+{"text": "My alternate email karensuzuki84@hotmail.com might be more reliable.", "entities": [{"text": "karensuzuki84@hotmail.com", "label": "EMAIL", "start": 19, "end": 44}]}
+{"text": "Call Fatima Lee at 824-326-2035 to schedule the appointment.", "entities": [{"text": "824-326-2035", "label": "PHONE", "start": 19, "end": 31}, {"text": "Fatima Lee", "label": "FULLNAME", "start": 5, "end": 15}]}
+{"text": "I need to file an insurance claim. Name: Min-ho Chen, SSN: 676-22-5687, DOB: 1986-11-16, Condition: hepatitis B. Phone: +1-212-905-9561.", "entities": [{"text": "Min-ho Chen", "label": "FULLNAME", "start": 41, "end": 52}, {"text": "+1-212-905-9561", "label": "PHONE", "start": 120, "end": 135}, {"text": "676-22-5687", "label": "SSN", "start": 59, "end": 70}, {"text": "1986-11-16", "label": "DATE_OF_BIRTH", "start": 77, "end": 87}, {"text": "hepatitis B", "label": "HEALTH_CONDITION", "start": 100, "end": 111}]}
+{"text": "My doctor says I have type 2 diabetes, which runs in my family.", "entities": [{"text": "type 2 diabetes", "label": "HEALTH_CONDITION", "start": 22, "end": 37}]}
+{"text": "Explain the difference between TCP and UDP protocols.", "entities": []}
+{"text": "I need to file an insurance claim. Name: Priya Nakamura, SSN: 875-67-3832, DOB: 07-03-1993, Condition: asthma. Phone: +1-506-180-7468.", "entities": [{"text": "Priya Nakamura", "label": "FULLNAME", "start": 41, "end": 55}, {"text": "+1-506-180-7468", "label": "PHONE", "start": 118, "end": 133}, {"text": "875-67-3832", "label": "SSN", "start": 62, "end": 73}, {"text": "07-03-1993", "label": "DATE_OF_BIRTH", "start": 80, "end": 90}, {"text": "asthma", "label": "HEALTH_CONDITION", "start": 103, "end": 109}]}
+{"text": "Card 9938-5745-5949-8912 was used for the online purchase yesterday.", "entities": [{"text": "9938-5745-5949-8912", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "I recently tested positive for breast cancer and my doctor prescribed lisinopril.", "entities": [{"text": "breast cancer", "label": "HEALTH_CONDITION", "start": 31, "end": 44}, {"text": "lisinopril", "label": "MEDICATION", "start": 70, "end": 80}]}
+{"text": "Connect to the VPN using 36.63.196.90 as the gateway.", "entities": [{"text": "36.63.196.90", "label": "IP_ADDRESS", "start": 25, "end": 37}]}
+{"text": "My date of birth is 2001-06-23.", "entities": [{"text": "2001-06-23", "label": "DATE_OF_BIRTH", "start": 20, "end": 30}]}
+{"text": "My home IP address is 1.219.103.177, can you whitelist it?", "entities": [{"text": "1.219.103.177", "label": "IP_ADDRESS", "start": 22, "end": 35}]}
+{"text": "I was diagnosed with epilepsy last year and take omeprazole daily.", "entities": [{"text": "epilepsy", "label": "HEALTH_CONDITION", "start": 21, "end": 29}, {"text": "omeprazole", "label": "MEDICATION", "start": 49, "end": 59}]}
+{"text": "What are the main differences between SQL and NoSQL databases?", "entities": []}
+{"text": "The invoice should be sent to sarah.williams@icloud.com for processing.", "entities": [{"text": "sarah.williams@icloud.com", "label": "EMAIL", "start": 30, "end": 55}]}
+{"text": "The pharmacy number is 480-146-1893, they close at 8.", "entities": [{"text": "480-146-1893", "label": "PHONE", "start": 23, "end": 35}]}
+{"text": "Can you explain how photosynthesis works?", "entities": []}
+{"text": "I've been using yukianderson@outlook.com for over ten years now.", "entities": [{"text": "yukianderson@outlook.com", "label": "EMAIL", "start": 16, "end": 40}]}
+{"text": "Reach me on my cell: (360) 102-7693.", "entities": [{"text": "(360) 102-7693", "label": "PHONE", "start": 21, "end": 35}]}
+{"text": "Please send the report to lindamartinez21@protonmail.com by end of day.", "entities": [{"text": "lindamartinez21@protonmail.com", "label": "EMAIL", "start": 26, "end": 56}]}
+{"text": "DOB: 10/13/1987, please use this for the registration.", "entities": [{"text": "10/13/1987", "label": "DATE_OF_BIRTH", "start": 5, "end": 15}]}
+{"text": "Hi, I'm Hiroshi Kim. My email is hiroshi_kim36@yahoo.com and my phone is (302) 838-5422. I was recently diagnosed with glaucoma.", "entities": [{"text": "Hiroshi Kim", "label": "FULLNAME", "start": 8, "end": 19}, {"text": "hiroshi_kim36@yahoo.com", "label": "EMAIL", "start": 33, "end": 56}, {"text": "(302) 838-5422", "label": "PHONE", "start": 73, "end": 87}, {"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 119, "end": 127}]}
+{"text": "My contact email is david_wilson86@icloud.com, feel free to write anytime.", "entities": [{"text": "david_wilson86@icloud.com", "label": "EMAIL", "start": 20, "end": 45}]}
+{"text": "My date of birth is 2005-09-17.", "entities": [{"text": "2005-09-17", "label": "DATE_OF_BIRTH", "start": 20, "end": 30}]}
+{"text": "Please send the report to linda_kim@yahoo.com by end of day.", "entities": [{"text": "linda_kim@yahoo.com", "label": "EMAIL", "start": 26, "end": 45}]}
+{"text": "Explain the concept of dependency injection in software engineering.", "entities": []}
+{"text": "Hi, I'm Min-ho Kim. My email is min-hokim@company.com and my phone is 656-263-3935. I was recently diagnosed with Crohn's disease.", "entities": [{"text": "Min-ho Kim", "label": "FULLNAME", "start": 8, "end": 18}, {"text": "min-hokim@company.com", "label": "EMAIL", "start": 32, "end": 53}, {"text": "656-263-3935", "label": "PHONE", "start": 70, "end": 82}, {"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 114, "end": 129}]}
+{"text": "I need to cancel card ending in 1637 3245 6456 8761.", "entities": [{"text": "1637 3245 6456 8761", "label": "CREDIT_CARD", "start": 32, "end": 51}]}
+{"text": "I've been using jean_santos@icloud.com for over ten years now.", "entities": [{"text": "jean_santos@icloud.com", "label": "EMAIL", "start": 16, "end": 38}]}
+{"text": "My contact email is mingpatel@outlook.com, feel free to write anytime.", "entities": [{"text": "mingpatel@outlook.com", "label": "EMAIL", "start": 20, "end": 41}]}
+{"text": "Dear Dr. Smith, I'm Jessica Garcia (jessica_garcia15@protonmail.com). My asthma has been getting worse despite atorvastatin. I live at 2034 River Rd, New York. You can reach me at 322-112-3248.", "entities": [{"text": "Jessica Garcia", "label": "FULLNAME", "start": 20, "end": 34}, {"text": "jessica_garcia15@protonmail.com", "label": "EMAIL", "start": 36, "end": 67}, {"text": "322-112-3248", "label": "PHONE", "start": 180, "end": 192}, {"text": "2034 River Rd", "label": "ADDRESS", "start": 135, "end": 148}, {"text": "asthma", "label": "HEALTH_CONDITION", "start": 73, "end": 79}, {"text": "atorvastatin", "label": "MEDICATION", "start": 111, "end": 123}]}
+{"text": "I recently tested positive for anxiety disorder and my doctor prescribed levothyroxine.", "entities": [{"text": "anxiety disorder", "label": "HEALTH_CONDITION", "start": 31, "end": 47}, {"text": "levothyroxine", "label": "MEDICATION", "start": 73, "end": 86}]}
+{"text": "Please verify identity using SSN 169-77-9914.", "entities": [{"text": "169-77-9914", "label": "SSN", "start": 33, "end": 44}]}
+{"text": "My SSN 163-67-2695 was compromised in the data breach.", "entities": [{"text": "163-67-2695", "label": "SSN", "start": 7, "end": 18}]}
+{"text": "You can call me at 295-542-2582 anytime after 5pm.", "entities": [{"text": "295-542-2582", "label": "PHONE", "start": 19, "end": 31}]}
+{"text": "I recently tested positive for Crohn's disease and my doctor prescribed gabapentin.", "entities": [{"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 31, "end": 46}, {"text": "gabapentin", "label": "MEDICATION", "start": 72, "end": 82}]}
+{"text": "The invoice should be sent to jessica_jackson10@yahoo.com for processing.", "entities": [{"text": "jessica_jackson10@yahoo.com", "label": "EMAIL", "start": 30, "end": 57}]}
+{"text": "Explain the difference between TCP and UDP protocols?", "entities": []}
+{"text": "The property at 5003 Maple Dr, Tokyo was recently appraised.", "entities": [{"text": "5003 Maple Dr", "label": "ADDRESS", "start": 16, "end": 29}]}
+{"text": "Dear Dr. Smith, I'm Raj Silva (rajsilva5@hotmail.com). My breast cancer has been getting worse despite levothyroxine. I live at 7822 Park Ave, Toronto. You can reach me at +1-902-894-3863.", "entities": [{"text": "Raj Silva", "label": "FULLNAME", "start": 20, "end": 29}, {"text": "rajsilva5@hotmail.com", "label": "EMAIL", "start": 31, "end": 52}, {"text": "+1-902-894-3863", "label": "PHONE", "start": 172, "end": 187}, {"text": "7822 Park Ave", "label": "ADDRESS", "start": 128, "end": 141}, {"text": "breast cancer", "label": "HEALTH_CONDITION", "start": 58, "end": 71}, {"text": "levothyroxine", "label": "MEDICATION", "start": 103, "end": 116}]}
+{"text": "The symptoms of coronary artery disease started showing after I turned 55.", "entities": [{"text": "coronary artery disease", "label": "HEALTH_CONDITION", "start": 16, "end": 39}]}
+{"text": "Please charge 9446-3290-6373-6218 for the subscription renewal.", "entities": [{"text": "9446-3290-6373-6218", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "My phone number +1-396-321-8933 has changed recently.", "entities": [{"text": "+1-396-321-8933", "label": "PHONE", "start": 16, "end": 31}]}
+{"text": "I need to update my SSN on file, it's 959-93-6493.", "entities": [{"text": "959-93-6493", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "Forward my mail to 3010 Washington Ave, Toronto 48200.", "entities": [{"text": "3010 Washington Ave", "label": "ADDRESS", "start": 19, "end": 38}]}
+{"text": "I found an unauthorized charge on 9221-8726-2020-3262.", "entities": [{"text": "9221-8726-2020-3262", "label": "CREDIT_CARD", "start": 34, "end": 53}]}
+{"text": "I noticed suspicious traffic from 18.4.84.113 in the logs.", "entities": [{"text": "18.4.84.113", "label": "IP_ADDRESS", "start": 34, "end": 45}]}
+{"text": "My doctor says I have type 2 diabetes, which runs in my family.", "entities": [{"text": "type 2 diabetes", "label": "HEALTH_CONDITION", "start": 22, "end": 37}]}
+{"text": "My alternate email ming.miller@protonmail.com might be more reliable.", "entities": [{"text": "ming.miller@protonmail.com", "label": "EMAIL", "start": 19, "end": 45}]}
+{"text": "What is the difference between supervised and unsupervised learning?", "entities": []}
+{"text": "Please update my records: name Sophie Suzuki, address 1030 River Rd, Mumbai, email sophiesuzuki@protonmail.com. My card 6327-5536-5278-5895 should be charged for the visit.", "entities": [{"text": "Sophie Suzuki", "label": "FULLNAME", "start": 31, "end": 44}, {"text": "sophiesuzuki@protonmail.com", "label": "EMAIL", "start": 83, "end": 110}, {"text": "6327-5536-5278-5895", "label": "CREDIT_CARD", "start": 120, "end": 139}, {"text": "1030 River Rd", "label": "ADDRESS", "start": 54, "end": 67}]}
+{"text": "What are the best practices for REST API design?", "entities": []}
+{"text": "I need to file an insurance claim. Name: Richard Ali, SSN: 491-97-7990, DOB: 05/15/1959, Condition: asthma. Phone: +1-243-572-1829.", "entities": [{"text": "Richard Ali", "label": "FULLNAME", "start": 41, "end": 52}, {"text": "+1-243-572-1829", "label": "PHONE", "start": 115, "end": 130}, {"text": "491-97-7990", "label": "SSN", "start": 59, "end": 70}, {"text": "05/15/1959", "label": "DATE_OF_BIRTH", "start": 77, "end": 87}, {"text": "asthma", "label": "HEALTH_CONDITION", "start": 100, "end": 106}]}
+{"text": "Please ship the package to 4578 River Rd, Moscow.", "entities": [{"text": "4578 River Rd", "label": "ADDRESS", "start": 27, "end": 40}]}
+{"text": "I need to update my SSN on file, it's 870-67-4833.", "entities": [{"text": "870-67-4833", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "My date of birth is 1952-02-10.", "entities": [{"text": "1952-02-10", "label": "DATE_OF_BIRTH", "start": 20, "end": 30}]}
+{"text": "The symptoms of hypertension started showing after I turned 57.", "entities": [{"text": "hypertension", "label": "HEALTH_CONDITION", "start": 16, "end": 28}]}
+{"text": "What is the capital of France?", "entities": []}
+{"text": "I was born on 1990-03-16 in London.", "entities": [{"text": "1990-03-16", "label": "DATE_OF_BIRTH", "start": 14, "end": 24}]}
+{"text": "I need to update my SSN on file, it's 614-77-7859.", "entities": [{"text": "614-77-7859", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "Please ship the package to 8753 Sunset Blvd, Los Angeles.", "entities": [{"text": "8753 Sunset Blvd", "label": "ADDRESS", "start": 27, "end": 43}]}
+{"text": "My contact email is lindajohnson@yahoo.com, feel free to write anytime.", "entities": [{"text": "lindajohnson@yahoo.com", "label": "EMAIL", "start": 20, "end": 42}]}
+{"text": "The 199.121.107.208 address was flagged for unusual activity.", "entities": [{"text": "199.121.107.208", "label": "IP_ADDRESS", "start": 4, "end": 19}]}
+{"text": "I moved from 8385 Lincoln St to a new place in Shanghai.", "entities": [{"text": "8385 Lincoln St", "label": "ADDRESS", "start": 13, "end": 28}]}
+{"text": "Card 5902 6511 9311 9351 was used for the online purchase yesterday.", "entities": [{"text": "5902 6511 9311 9351", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "I recently tested positive for coronary artery disease and my doctor prescribed gabapentin.", "entities": [{"text": "coronary artery disease", "label": "HEALTH_CONDITION", "start": 31, "end": 54}, {"text": "gabapentin", "label": "MEDICATION", "start": 80, "end": 90}]}
+{"text": "Connect to the VPN using 69.187.21.195 as the gateway.", "entities": [{"text": "69.187.21.195", "label": "IP_ADDRESS", "start": 25, "end": 38}]}
+{"text": "Hi, I'm Christopher Hassan. My email is christopherhassan@icloud.com and my phone is (273) 181-3654. I was recently diagnosed with coronary artery disease.", "entities": [{"text": "Christopher Hassan", "label": "FULLNAME", "start": 8, "end": 26}, {"text": "christopherhassan@icloud.com", "label": "EMAIL", "start": 40, "end": 68}, {"text": "(273) 181-3654", "label": "PHONE", "start": 85, "end": 99}, {"text": "coronary artery disease", "label": "HEALTH_CONDITION", "start": 131, "end": 154}]}
+{"text": "I registered with jennifertaylor@company.com but haven't received the confirmation.", "entities": [{"text": "jennifertaylor@company.com", "label": "EMAIL", "start": 18, "end": 44}]}
+{"text": "I need to update my SSN on file, it's 292-51-8792.", "entities": [{"text": "292-51-8792", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "My doctor says I have glaucoma, which runs in my family.", "entities": [{"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 22, "end": 30}]}
+{"text": "I noticed suspicious traffic from 127.137.165.213 in the logs.", "entities": [{"text": "127.137.165.213", "label": "IP_ADDRESS", "start": 34, "end": 49}]}
+{"text": "I recently tested positive for depression and my doctor prescribed albuterol.", "entities": [{"text": "depression", "label": "HEALTH_CONDITION", "start": 31, "end": 41}, {"text": "albuterol", "label": "MEDICATION", "start": 67, "end": 76}]}
+{"text": "I was diagnosed with chronic kidney disease last year and take levothyroxine daily.", "entities": [{"text": "chronic kidney disease", "label": "HEALTH_CONDITION", "start": 21, "end": 43}, {"text": "levothyroxine", "label": "MEDICATION", "start": 63, "end": 76}]}
+{"text": "My social security number is 756-71-7081, registered in Illinois.", "entities": [{"text": "756-71-7081", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "I accidentally shared my SSN 250-65-2502 with someone I shouldn't have.", "entities": [{"text": "250-65-2502", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "Hi, I'm John Smith. My email is john_smith@gmail.com and my phone is 985-525-7939. I was recently diagnosed with multiple sclerosis.", "entities": [{"text": "John Smith", "label": "FULLNAME", "start": 8, "end": 18}, {"text": "john_smith@gmail.com", "label": "EMAIL", "start": 32, "end": 52}, {"text": "985-525-7939", "label": "PHONE", "start": 69, "end": 81}, {"text": "multiple sclerosis", "label": "HEALTH_CONDITION", "start": 113, "end": 131}]}
+{"text": "The symptoms of type 2 diabetes started showing after I turned 43.", "entities": [{"text": "type 2 diabetes", "label": "HEALTH_CONDITION", "start": 16, "end": 31}]}
+{"text": "My date of birth is 1961-08-20.", "entities": [{"text": "1961-08-20", "label": "DATE_OF_BIRTH", "start": 20, "end": 30}]}
+{"text": "Connect to the VPN using 185.109.77.236 as the gateway.", "entities": [{"text": "185.109.77.236", "label": "IP_ADDRESS", "start": 25, "end": 39}]}
+{"text": "Please send the report to barbarajones@hotmail.com by end of day.", "entities": [{"text": "barbarajones@hotmail.com", "label": "EMAIL", "start": 26, "end": 50}]}
+{"text": "What is the capital of France?", "entities": []}
+{"text": "I tried calling +1-348-233-9850 but got no answer.", "entities": [{"text": "+1-348-233-9850", "label": "PHONE", "start": 16, "end": 31}]}
+{"text": "I live at 9316 Forest Ln, Tokyo.", "entities": [{"text": "9316 Forest Ln", "label": "ADDRESS", "start": 10, "end": 24}]}
+{"text": "The property at 254 Hill St, London was recently appraised.", "entities": [{"text": "254 Hill St", "label": "ADDRESS", "start": 16, "end": 27}]}
+{"text": "You can reach me at williamnakamura1@hotmail.com for further details.", "entities": [{"text": "williamnakamura1@hotmail.com", "label": "EMAIL", "start": 20, "end": 48}]}
+{"text": "My social security number is 483-38-1461, registered in New York.", "entities": [{"text": "483-38-1461", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "DOB: 11/05/1970, please use this for the registration.", "entities": [{"text": "11/05/1970", "label": "DATE_OF_BIRTH", "start": 5, "end": 15}]}
+{"text": "I was diagnosed with asthma last year and take metoprolol daily.", "entities": [{"text": "asthma", "label": "HEALTH_CONDITION", "start": 21, "end": 27}, {"text": "metoprolol", "label": "MEDICATION", "start": 47, "end": 57}]}
+{"text": "My doctor says I have type 2 diabetes, which runs in my family.", "entities": [{"text": "type 2 diabetes", "label": "HEALTH_CONDITION", "start": 22, "end": 37}]}
+{"text": "My card number is 3580-3852-6922-9335, expiration 12/27.", "entities": [{"text": "3580-3852-6922-9335", "label": "CREDIT_CARD", "start": 18, "end": 37}]}
+{"text": "The server at 81.71.126.71 seems to be down.", "entities": [{"text": "81.71.126.71", "label": "IP_ADDRESS", "start": 14, "end": 26}]}
+{"text": "The emergency contact is 752-997-6994, please save it.", "entities": [{"text": "752-997-6994", "label": "PHONE", "start": 25, "end": 37}]}
+{"text": "The pharmacy number is 910-607-5722, they close at 8.", "entities": [{"text": "910-607-5722", "label": "PHONE", "start": 23, "end": 35}]}
+{"text": "Reach me on my cell: +1-743-622-4176.", "entities": [{"text": "+1-743-622-4176", "label": "PHONE", "start": 21, "end": 36}]}
+{"text": "My home address is 8247 Lincoln St in Houston.", "entities": [{"text": "8247 Lincoln St", "label": "ADDRESS", "start": 19, "end": 34}]}
+{"text": "I need to file an insurance claim. Name: Thomas Lee, SSN: 620-61-6544, DOB: 03-16-1988, Condition: hypertension. Phone: +1-341-975-2951.", "entities": [{"text": "Thomas Lee", "label": "FULLNAME", "start": 41, "end": 51}, {"text": "+1-341-975-2951", "label": "PHONE", "start": 120, "end": 135}, {"text": "620-61-6544", "label": "SSN", "start": 58, "end": 69}, {"text": "03-16-1988", "label": "DATE_OF_BIRTH", "start": 76, "end": 86}, {"text": "hypertension", "label": "HEALTH_CONDITION", "start": 99, "end": 111}]}
+{"text": "Contact Robert Miller at robertmiller56@icloud.com regarding the project update.", "entities": [{"text": "robertmiller56@icloud.com", "label": "EMAIL", "start": 25, "end": 50}, {"text": "Robert Miller", "label": "FULLNAME", "start": 8, "end": 21}]}
+{"text": "Can you help me understand my glaucoma treatment options with amlodipine?", "entities": [{"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 30, "end": 38}, {"text": "amlodipine", "label": "MEDICATION", "start": 62, "end": 72}]}
+{"text": "I tried calling 548-386-5526 but got no answer.", "entities": [{"text": "548-386-5526", "label": "PHONE", "start": 16, "end": 28}]}
+{"text": "Patient Barbara Chen, DOB 1961-11-11, SSN 203-53-5944, presents with epilepsy. Current medication: albuterol. Contact: 274-482-7481.", "entities": [{"text": "Barbara Chen", "label": "FULLNAME", "start": 8, "end": 20}, {"text": "274-482-7481", "label": "PHONE", "start": 119, "end": 131}, {"text": "203-53-5944", "label": "SSN", "start": 42, "end": 53}, {"text": "1961-11-11", "label": "DATE_OF_BIRTH", "start": 26, "end": 36}, {"text": "epilepsy", "label": "HEALTH_CONDITION", "start": 69, "end": 77}, {"text": "albuterol", "label": "MEDICATION", "start": 99, "end": 108}]}
+{"text": "Please verify identity using SSN 951-46-2257.", "entities": [{"text": "951-46-2257", "label": "SSN", "start": 33, "end": 44}]}
+{"text": "Can you help me debug this JavaScript error?", "entities": []}
+{"text": "I tried calling (830) 927-9817 but got no answer.", "entities": [{"text": "(830) 927-9817", "label": "PHONE", "start": 16, "end": 30}]}
+{"text": "Please ship the package to 1678 Jefferson Blvd, Phoenix.", "entities": [{"text": "1678 Jefferson Blvd", "label": "ADDRESS", "start": 27, "end": 46}]}
+{"text": "My phone number (978) 877-2234 has changed recently.", "entities": [{"text": "(978) 877-2234", "label": "PHONE", "start": 16, "end": 30}]}
+{"text": "I noticed suspicious traffic from 171.84.26.102 in the logs.", "entities": [{"text": "171.84.26.102", "label": "IP_ADDRESS", "start": 34, "end": 47}]}
+{"text": "Can you explain how photosynthesis works?", "entities": []}
+{"text": "The invoice should be sent to hiroshi_hernandez@icloud.com for processing.", "entities": [{"text": "hiroshi_hernandez@icloud.com", "label": "EMAIL", "start": 30, "end": 58}]}
+{"text": "My card number is 3526-3804-6531-1674, expiration 12/27.", "entities": [{"text": "3526-3804-6531-1674", "label": "CREDIT_CARD", "start": 18, "end": 37}]}
+{"text": "I live at 7453 Jefferson Blvd, São Paulo.", "entities": [{"text": "7453 Jefferson Blvd", "label": "ADDRESS", "start": 10, "end": 29}]}
+{"text": "The emergency contact is 824-991-7267, please save it.", "entities": [{"text": "824-991-7267", "label": "PHONE", "start": 25, "end": 37}]}
+{"text": "Can you help me understand my glaucoma treatment options with levothyroxine?", "entities": [{"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 30, "end": 38}, {"text": "levothyroxine", "label": "MEDICATION", "start": 62, "end": 75}]}
+{"text": "The form requires SSN: 196-81-7333 for verification.", "entities": [{"text": "196-81-7333", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "You can reach me at min-ho.kim18@gmail.com for further details.", "entities": [{"text": "min-ho.kim18@gmail.com", "label": "EMAIL", "start": 20, "end": 42}]}
+{"text": "I was diagnosed with Parkinson's disease last year and take albuterol daily.", "entities": [{"text": "Parkinson's disease", "label": "HEALTH_CONDITION", "start": 21, "end": 40}, {"text": "albuterol", "label": "MEDICATION", "start": 60, "end": 69}]}
+{"text": "My date of birth is 1998-04-09.", "entities": [{"text": "1998-04-09", "label": "DATE_OF_BIRTH", "start": 20, "end": 30}]}
+{"text": "I found an unauthorized charge on 7523 8842 9612 7730.", "entities": [{"text": "7523 8842 9612 7730", "label": "CREDIT_CARD", "start": 34, "end": 53}]}
+{"text": "The emergency contact is (548) 906-9318, please save it.", "entities": [{"text": "(548) 906-9318", "label": "PHONE", "start": 25, "end": 39}]}
+{"text": "Card 9151-7018-9507-5369 was used for the online purchase yesterday.", "entities": [{"text": "9151-7018-9507-5369", "label": "CREDIT_CARD", "start": 5, "end": 24}]}
+{"text": "You can reach me at elizabeth.kumar6@outlook.com for further details.", "entities": [{"text": "elizabeth.kumar6@outlook.com", "label": "EMAIL", "start": 20, "end": 48}]}
+{"text": "The property at 4126 Lincoln St, Toronto was recently appraised.", "entities": [{"text": "4126 Lincoln St", "label": "ADDRESS", "start": 16, "end": 31}]}
+{"text": "How does a neural network learn from training data?", "entities": []}
+{"text": "I was diagnosed with lupus last year and take omeprazole daily.", "entities": [{"text": "lupus", "label": "HEALTH_CONDITION", "start": 21, "end": 26}, {"text": "omeprazole", "label": "MEDICATION", "start": 46, "end": 56}]}
+{"text": "The server at 59.196.45.188 seems to be down.", "entities": [{"text": "59.196.45.188", "label": "IP_ADDRESS", "start": 14, "end": 27}]}
+{"text": "I found an unauthorized charge on 7442-9281-8491-4944.", "entities": [{"text": "7442-9281-8491-4944", "label": "CREDIT_CARD", "start": 34, "end": 53}]}
+{"text": "Reach me on my cell: +1-785-467-5847.", "entities": [{"text": "+1-785-467-5847", "label": "PHONE", "start": 21, "end": 36}]}
+{"text": "What books would you recommend for learning machine learning?", "entities": []}
+{"text": "I need help writing a Python function to sort a list?", "entities": []}
+{"text": "Contact Min-ho Rodriguez at min-horodriguez83@hotmail.com regarding the project update.", "entities": [{"text": "min-horodriguez83@hotmail.com", "label": "EMAIL", "start": 28, "end": 57}, {"text": "Min-ho Rodriguez", "label": "FULLNAME", "start": 8, "end": 24}]}
+{"text": "Please verify identity using SSN 708-74-7299.", "entities": [{"text": "708-74-7299", "label": "SSN", "start": 33, "end": 44}]}
+{"text": "Can you help me understand my glaucoma treatment options with albuterol?", "entities": [{"text": "glaucoma", "label": "HEALTH_CONDITION", "start": 30, "end": 38}, {"text": "albuterol", "label": "MEDICATION", "start": 62, "end": 71}]}
+{"text": "The symptoms of Parkinson's disease started showing after I turned 32.", "entities": [{"text": "Parkinson's disease", "label": "HEALTH_CONDITION", "start": 16, "end": 35}]}
+{"text": "Please ship the package to 5929 Jefferson Blvd, Mumbai.", "entities": [{"text": "5929 Jefferson Blvd", "label": "ADDRESS", "start": 27, "end": 46}]}
+{"text": "I noticed suspicious traffic from 167.154.81.224 in the logs.", "entities": [{"text": "167.154.81.224", "label": "IP_ADDRESS", "start": 34, "end": 48}]}
+{"text": "My SSN 850-94-2698 was compromised in the data breach.", "entities": [{"text": "850-94-2698", "label": "SSN", "start": 7, "end": 18}]}
+{"text": "Dear Dr. Smith, I'm Raj Silva (rajsilva@icloud.com). My epilepsy has been getting worse despite omeprazole. I live at 8493 Pine Rd, Toronto. You can reach me at 716-493-7859.", "entities": [{"text": "Raj Silva", "label": "FULLNAME", "start": 20, "end": 29}, {"text": "rajsilva@icloud.com", "label": "EMAIL", "start": 31, "end": 50}, {"text": "716-493-7859", "label": "PHONE", "start": 161, "end": 173}, {"text": "8493 Pine Rd", "label": "ADDRESS", "start": 118, "end": 130}, {"text": "epilepsy", "label": "HEALTH_CONDITION", "start": 56, "end": 64}, {"text": "omeprazole", "label": "MEDICATION", "start": 96, "end": 106}]}
+{"text": "The emergency contact is (513) 357-4777, please save it.", "entities": [{"text": "(513) 357-4777", "label": "PHONE", "start": 25, "end": 39}]}
+{"text": "My home IP address is 64.74.164.213, can you whitelist it?", "entities": [{"text": "64.74.164.213", "label": "IP_ADDRESS", "start": 22, "end": 35}]}
+{"text": "I need to update my SSN on file, it's 343-48-2996.", "entities": [{"text": "343-48-2996", "label": "SSN", "start": 38, "end": 49}]}
+{"text": "I registered with ahmed.miller@gmail.com but haven't received the confirmation.", "entities": [{"text": "ahmed.miller@gmail.com", "label": "EMAIL", "start": 18, "end": 40}]}
+{"text": "I need to cancel card ending in 3353 6121 6231 6658.", "entities": [{"text": "3353 6121 6231 6658", "label": "CREDIT_CARD", "start": 32, "end": 51}]}
+{"text": "My birthday 08/10/1958 is coming up next month.", "entities": [{"text": "08/10/1958", "label": "DATE_OF_BIRTH", "start": 12, "end": 22}]}
+{"text": "I live at 1384 Jefferson Blvd, Shanghai.", "entities": [{"text": "1384 Jefferson Blvd", "label": "ADDRESS", "start": 10, "end": 29}]}
+{"text": "Please charge 7070-9437-2739-6228 for the subscription renewal.", "entities": [{"text": "7070-9437-2739-6228", "label": "CREDIT_CARD", "start": 14, "end": 33}]}
+{"text": "Call Michael Taylor at (906) 356-8484 to schedule the appointment.", "entities": [{"text": "(906) 356-8484", "label": "PHONE", "start": 23, "end": 37}, {"text": "Michael Taylor", "label": "FULLNAME", "start": 5, "end": 19}]}
+{"text": "Please send the report to patricia.thomas41@outlook.com by end of day.", "entities": [{"text": "patricia.thomas41@outlook.com", "label": "EMAIL", "start": 26, "end": 55}]}
+{"text": "My home address is 4693 Sunset Blvd in Los Angeles.", "entities": [{"text": "4693 Sunset Blvd", "label": "ADDRESS", "start": 19, "end": 35}]}
+{"text": "I need to cancel card ending in 1829-5754-7293-7850.", "entities": [{"text": "1829-5754-7293-7850", "label": "CREDIT_CARD", "start": 32, "end": 51}]}
+{"text": "My social security number is 614-57-4862, registered in Florida.", "entities": [{"text": "614-57-4862", "label": "SSN", "start": 29, "end": 40}]}
+{"text": "The form requires SSN: 792-40-8277 for verification.", "entities": [{"text": "792-40-8277", "label": "SSN", "start": 23, "end": 34}]}
+{"text": "Connect to the VPN using 175.24.23.26 as the gateway.", "entities": [{"text": "175.24.23.26", "label": "IP_ADDRESS", "start": 25, "end": 37}]}
+{"text": "I need to file an insurance claim. Name: Min-ho Miller, SSN: 670-42-6638, DOB: 1991-10-19, Condition: Crohn's disease. Phone: 466-469-6903.", "entities": [{"text": "Min-ho Miller", "label": "FULLNAME", "start": 41, "end": 54}, {"text": "466-469-6903", "label": "PHONE", "start": 126, "end": 138}, {"text": "670-42-6638", "label": "SSN", "start": 61, "end": 72}, {"text": "1991-10-19", "label": "DATE_OF_BIRTH", "start": 79, "end": 89}, {"text": "Crohn's disease", "label": "HEALTH_CONDITION", "start": 102, "end": 117}]}
+{"text": "Please send the report to maria.suzuki@company.com by end of day.", "entities": [{"text": "maria.suzuki@company.com", "label": "EMAIL", "start": 26, "end": 50}]}
+{"text": "Please ship the package to 4490 Maple Dr, Mumbai.", "entities": [{"text": "4490 Maple Dr", "label": "ADDRESS", "start": 27, "end": 40}]}
+{"text": "I need to cancel card ending in 4728 1841 8871 3793.", "entities": [{"text": "4728 1841 8871 3793", "label": "CREDIT_CARD", "start": 32, "end": 51}]}
+{"text": "My alternate email michael.tanaka@yahoo.com might be more reliable.", "entities": [{"text": "michael.tanaka@yahoo.com", "label": "EMAIL", "start": 19, "end": 43}]}
+{"text": "You can call me at (585) 529-8432 anytime after 5pm.", "entities": [{"text": "(585) 529-8432", "label": "PHONE", "start": 19, "end": 33}]}
