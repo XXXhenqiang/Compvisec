@@ -4,6 +4,7 @@ ONNX NER 推理层。今日 MOCK，明日替换为真实 ONNX 模型。
 """
 
 import numpy as np
+import os
 from typing import List, Dict
 from engine.decoder import BIOESViterbiDecoder, BIOES_LABEL2ID, BIOES_ID2LABEL, bioes_to_entities
 
