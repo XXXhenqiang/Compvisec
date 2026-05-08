@@ -24,8 +24,8 @@ from engine.audit_logger import AuditLogger
 from engine.compliance_engine import ComplianceRuleEngine
 from engine.context_collector import ContextCollector
 from engine.risk_estimator import LeakageRiskEstimator
-from engine.risk_scorer import UnifiedRiskScorer
-from engine.suggestion_generator import RuleBasedSuggestionGenerator
+from engine.risk_estimator import UnifiedRiskScorer
+from engine.suggestion_gen import RuleBasedSuggestionGenerator
 
 
 class RosiePipeline:

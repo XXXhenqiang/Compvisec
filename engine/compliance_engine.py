@@ -14,7 +14,7 @@ from engine import (
 
 class ComplianceRuleEngine:
 
-    def __init__(self, rules_dir: str = "rules/"):
+    def __init__(self, rules_dir: str = "shared/regulations/"):
         self.rules = {}
         self._load_rules(rules_dir)
 

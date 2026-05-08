@@ -26,7 +26,7 @@ FILE_MANIFEST = {
     "core_engine": [
         ("engine/__init__.py", "PIIType / RiskLevel / ActionType / PIIEntity / PipelineResult / 注册表初始化"),
         ("engine/base.py", "BaseDetector 抽象基类与全局注册表"),
-        ("engine/decoder.py", "BIOESViterbiDecoder（标签合法性约束）"),
+        ("engine/decoder.py", "BIOViterbiDecoder（BIO 标签合法性约束，字符级偏移输出）"),
         ("engine/ner.py", "SpacyNERDetector + CombinedExplicitDetector（旧 L1，已注册 spacy）"),
         ("engine/onnx_ner.py", "ONNXNER + ONNXDetector（predict 为 MOCK）"),
         ("engine/ner_bridge.py", "CombinedDetector 骨架（Explicit + Neural，Neural 为 MOCK）"),

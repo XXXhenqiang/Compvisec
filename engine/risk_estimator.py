@@ -300,4 +300,4 @@ class UnifiedRiskScorer:
             RiskLevel.MEDIUM: 0.5,
             RiskLevel.HIGH: 0.9,
         }
-        return level_map.get(risk_assessment.level, 0.2)
+        return level_map.get(risk_assessment.risk_level, 0.2)

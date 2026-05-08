@@ -14,10 +14,10 @@ from engine import PIIEntity, PIIType
 
 # 导入今日交付的 decoder
 from engine.decoder import (
-    BIOESViterbiDecoder,
-    BIOES_LABEL2ID,
-    BIOES_ID2LABEL,
-    bioes_to_entities,
+    BIOViterbiDecoder,
+    BIO_LABEL2ID,
+    BIO_ID2LABEL,
+    bio_to_entities,
 )
 
 
@@ -67,7 +67,7 @@ class NeuralNER:
     今日先给框架，明日你接入真实 ONNX 模型后替换 predict() 实现。
     """
     
-    # BIOES 实体类型 -> PIIType 映射
+    # BIO 实体类型 -> PIIType 映射
     TYPE_MAP = {
         "PER": PIIType.person,
         "LOC": PIIType.address,      # 如需细分 LOC/ADDRESS，可扩展
@@ -76,7 +76,7 @@ class NeuralNER:
 
     def __init__(self, model_path: Optional[str] = None):
         self.model_path = model_path
-        self.decoder = BIOESViterbiDecoder(BIOES_LABEL2ID, BIOES_ID2LABEL)
+        self.decoder = BIOViterbiDecoder(BIO_LABEL2ID, BIO_ID2LABEL)
         self._session = None
         if model_path:
             self._load_model(model_path)
@@ -92,8 +92,8 @@ class NeuralNER:
         明日你接入 ONNX 后：
           1. Tokenize text -> tokens
           2. ONNX 推理 -> emissions (seq_len, n_tags)
-          3. self.decoder.decode(emissions) -> bioes_tags
-          4. bioes_to_entities() -> 合并为 DetectedEntity
+          3. raw_entities = self.decoder.decode(emissions[0], offset_mapping, tokens)
+          4. 映射为 DetectedEntity
         """
         if self._session is None:
             return []
@@ -101,8 +101,7 @@ class NeuralNER:
         # TODO: 接入真实 ONNX 推理
         # tokens = tokenizer.tokenize(text)
         # emissions = self._session.run(None, {self.input_name: inputs})[0]
-        # bioes_tags = self.decoder.decode(emissions[0])
-        # entities = bioes_to_entities(tokens, bioes_tags)
+        # raw_entities = self.decoder.decode(emissions[0], offset_mapping, tokens)
         # ... 映射为 DetectedEntity
         return []
 

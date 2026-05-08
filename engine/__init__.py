@@ -71,7 +71,10 @@ class PIIEntity:
     start: int
     end: int
     confidence: float = 1.0
-    source: str = "unknown"
+    source: str 
+    @property
+    def label(self) -> PIIType:
+        return self.type
 
 
 @dataclass

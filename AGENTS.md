@@ -22,7 +22,7 @@
 ├── engine/
 │   ├── __init__.py               # ✅ 5.0 KB，PIIType / RiskLevel / PIIEntity / PipelineResult / 注册表初始化
 │   ├── base.py                   # ✅ 2.8 KB，BaseDetector 抽象基类与全局注册表
-│   ├── decoder.py                # ✅ 4.0 KB，BIOESViterbiDecoder（标签合法性约束）
+│   ├── decoder.py                # ✅ 7.9 KB，BIOViterbiDecoder（BIO 标签合法性约束，字符级偏移输出）
 │   ├── ner.py                    # ✅ 10.3 KB，SpacyNERDetector + CombinedExplicitDetector（旧 L1，已注册 "spacy"）
 │   ├── onnx_ner.py               # 🟡 8.1 KB，ONNXNER + ONNXDetector（predict 为 MOCK，待接入真实推理）
 │   ├── ner_bridge.py             # 🟡 4.8 KB，CombinedDetector 骨架（Explicit + Neural，Neural 为 MOCK）
